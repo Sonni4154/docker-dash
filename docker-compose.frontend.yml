@@ -1,0 +1,32 @@
+
+networks:
+  qb-network:
+    external: true
+
+services:
+  frontend:
+    build:
+      context: ./apps/frontend
+      dockerfile: Dockerfile
+      target: ${NODE_ENV:-development}
+    image: qb-frontend:${VERSION:-latest}
+    container_name: qb-frontend
+    restart: unless-stopped
+    command: npm run dev
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      NEXT_TELEMETRY_DISABLED: '1'
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:3000}
+    ports:
+      - '${FRONTEND_PORT:-3001}:3000'
+    networks:
+      - qb-network
+    volumes:
+      - ./apps/frontend:/app
+      - /app/node_modules
+      - /app/.next
+      - ./logs/frontend:/app/logs
+    depends_on:
+      - api

@@ -1,0 +1,129 @@
+# docker-compose.api.yml
+# API, Worker, and Scheduler for Sister Service Dashboard
+# Use with docker-compose.yml and docker-compose.frontend.yml
+
+networks:
+  qb-network:
+    external: true
+
+services:
+  # ------------------------------------------------------------
+  # NestJS API Server
+  # ------------------------------------------------------------
+  api:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+      target: development
+    image: qb-api:latest
+    container_name: qb-api
+    restart: unless-stopped
+    command: npm run start:dev
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      SERVICE_ROLE: api
+      PORT: 3000
+      DATABASE_URL: postgresql://${API_POSTGRES_USER:-qb_api}:${API_POSTGRES_PASSWORD:-qb_api_password}@postgres_api:5432/${API_POSTGRES_DB:-qb_quickbooks_mirror}
+      REDIS_URL: redis://:${REDIS_PASSWORD:-redis_password}@redis:6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-redis_password}
+    ports:
+      - '${API_PORT:-3000}:3000'
+      - '9229:9229'   # debug port
+    networks:
+      - qb-network
+#    volumes:
+ #     - ./apps/api:/app
+##      - /app/node_modules
+#      - ./logs/api:/app/logs
+    depends_on:
+      postgres_api:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:3000/health']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '10m'
+        max-file: '5'
+
+  # ------------------------------------------------------------
+  # BullMQ Worker (handles QuickBooks sync, webhooks, etc.)
+  # ------------------------------------------------------------
+  worker:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+      target: development
+    image: qb-worker:latest
+    container_name: qb-worker
+    restart: unless-stopped
+    command: npm run start:worker:dev
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      SERVICE_ROLE: worker
+      DATABASE_URL: postgresql://${API_POSTGRES_USER:-qb_api}:${API_POSTGRES_PASSWORD:-qb_api_password}@postgres_api:5432/${API_POSTGRES_DB:-qb_quickbooks_mirror}
+      REDIS_URL: redis://:${REDIS_PASSWORD:-redis_password}@redis:6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-redis_password}
+    networks:
+      - qb-network
+    volumes:
+      - ./apps/api:/app
+#      - /app/node_modules
+      - ./logs/worker:/app/logs
+    depends_on:
+      postgres_api:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '10m'
+        max-file: '5'
+
+  # ------------------------------------------------------------
+  # Scheduler (cron-like jobs: token refresh, report generation)
+  # ------------------------------------------------------------
+  scheduler:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+      target: development
+    image: qb-scheduler:latest
+    container_name: qb-scheduler
+    restart: unless-stopped
+    command: npm run start:scheduler:dev
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      SERVICE_ROLE: scheduler
+      DATABASE_URL: postgresql://${API_POSTGRES_USER:-qb_api}:${API_POSTGRES_PASSWORD:-qb_api_password}@postgres_api:5432/${API_POSTGRES_DB:-qb_quickbooks_mirror}
+      REDIS_URL: redis://:${REDIS_PASSWORD:-redis_password}@redis:6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-redis_password}
+    networks:
+      - qb-network
+    volumes:
+      - ./apps/api:/app
+#      - /app/node_modules
+      - ./logs/scheduler:/app/logs
+    depends_on:
+      postgres_api:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '10m'
+        max-file: '5'

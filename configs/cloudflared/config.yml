@@ -1,0 +1,6 @@
+tunnel: 43e5c62a-7b9c-4689-af6a-ae0bd21e1ce1
+credentials-file: /etc/cloudflared/credentials.json
+ingress:
+  - hostname: quickbooks.wemakemarin.com
+    service: http://caddy:80
+  - service: http_status:404

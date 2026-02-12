@@ -1,0 +1,9 @@
+{
+  "databaseUrl": {
+    "value": "DATABASE_URL",
+    "fromEnv": true
+  },
+  "migrationsTable": "pgmigrations",
+  "dir": "migrations",
+  "schema": "public"
+}

@@ -1,0 +1,2986 @@
+qb-redis  | 1:C 12 Feb 2026 08:48:37.179 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+qb-redis  | 1:C 12 Feb 2026 08:48:37.179 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+qb-redis  | 1:C 12 Feb 2026 08:48:37.179 * Redis version=7.4.7, bits=64, commit=00000000, modified=0, pid=1, just started
+qb-redis  | 1:C 12 Feb 2026 08:48:37.179 * Configuration loaded
+qb-redis  | 1:M 12 Feb 2026 08:48:37.180 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+qb-redis  | 1:M 12 Feb 2026 08:48:37.180 * monotonic clock: POSIX clock_gettime
+qb-redis  | 1:M 12 Feb 2026 08:48:37.181 * Running mode=standalone, port=6379.
+qb-redis  | 1:M 12 Feb 2026 08:48:37.182 * Server initialized
+qb-redis  | 1:M 12 Feb 2026 08:48:37.186 * Reading RDB base file on AOF loading...
+qb-redis  | 1:M 12 Feb 2026 08:48:37.186 * Loading RDB produced by version 7.4.7
+qb-redis  | 1:M 12 Feb 2026 08:48:37.186 * RDB age 947 seconds
+qb-redis  | 1:M 12 Feb 2026 08:48:37.186 * RDB memory usage when created 0.91 Mb
+qb-redis  | 1:M 12 Feb 2026 08:48:37.186 * RDB is base AOF
+qb-redis  | 1:M 12 Feb 2026 08:48:37.186 * Done loading RDB, keys loaded: 0, keys expired: 0.
+qb-redis  | 1:M 12 Feb 2026 08:48:37.187 * DB loaded from base file appendonly.aof.1.base.rdb: 0.001 seconds
+qb-redis  | 1:M 12 Feb 2026 08:48:37.187 * DB loaded from append only file: 0.001 seconds
+qb-redis  | 1:M 12 Feb 2026 08:48:37.187 * Opening AOF incr file appendonly.aof.1.incr.aof on server start
+qb-redis  | 1:M 12 Feb 2026 08:48:37.187 * Ready to accept connections tcp
+qb-api    | 
+qb-api    | > sister-service-api@0.1.0 start:dev
+qb-api    | > nest start --watch
+qb-api    | 
+qb-api    | [2J[3J[H[[90m8:55:29 AM[0m] Starting compilation in watch mode...
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'babel__generator'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'babel__generator'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'babel__template'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'babel__template'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'body-parser'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'body-parser'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'estree'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'estree'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'http-errors'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'http-errors'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'istanbul-lib-report'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'istanbul-lib-report'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'json-schema'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'json-schema'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'passport'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'passport'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'passport-strategy'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'passport-strategy'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'qs'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'qs'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'range-parser'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'range-parser'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'send'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'send'
+qb-api    | 
+qb-api    | [91merror[0m[90m TS2688: [0mCannot find type definition file for 'yargs-parser'.
+qb-api    |   The file is in the program because:
+qb-api    |     Entry point for implicit type library 'yargs-parser'
+qb-api    | 
+qb-api    | [[90m8:55:32 AM[0m] Found 13 errors. Watching for file changes.
+qb-api    | 
+qb-migration  | 
+qb-migration  | > sister-service-api@0.1.0 migrate:up
+qb-migration  | > node-pg-migrate up
+qb-migration  | 
+qb-migration  | Can't determine timestamp for 002
+qb-migration  | Can't determine timestamp for 001
+qb-migration  | Can't determine timestamp for 003
+qb-migration  | Can't determine timestamp for 002
+qb-migration  | Can't determine timestamp for 004
+qb-migration  | Can't determine timestamp for 003
+qb-migration  | Can't determine timestamp for 004
+qb-migration  | Can't determine timestamp for 001
+qb-migration  | Can't determine timestamp for 003
+qb-migration  | Can't determine timestamp for 002
+qb-migration  | > Migrating files:
+qb-migration  | > - 001_initial_schema
+qb-migration  | > - 002_quickbooks_sync
+qb-migration  | > - 003_employee_features
+qb-migration  | > - 004_llm_changes_tracking
+qb-migration  | ### MIGRATION 001_initial_schema (UP) ###
+qb-migration  | -- CREATE NEW FILE: backend/migrations/001_initial_schema.sql
+qb-migration  | -- Initial Database Schema for Sister Service Dashboard
+qb-migration  | -- Core tables for users, authentication, and basic business entities
+qb-migration  | 
+qb-frontend   | npm error Missing script: "development"
+qb-frontend   | npm error
+qb-caddy      | {"level":"info","ts":1770886128.8403828,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-n8n    | User settings loaded from: /home/node/.n8n/config
+qb-caddy      | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-cloudflared  | 2026-02-12T08:48:49Z INF Starting tunnel tunnelID=43e5c62a-7b9c-4689-af6a-ae0bd21e1ce1
+qb-cloudflared  | 2026-02-12T08:48:49Z INF Version 2024.10.0 (Checksum d605ed58b063d18bb91df5815a4d52e630e71bd6da4491d18dc886f61b014bcd)
+qb-cloudflared  | 2026-02-12T08:48:49Z INF GOOS: linux, GOVersion: go1.22.2-devel-cf, GoArch: amd64
+qb-cloudflared  | 2026-02-12T08:48:49Z INF Settings: map[no-autoupdate:true token:*****]
+qb-cloudflared  | 2026-02-12T08:48:49Z INF Environmental variables map[CLOUDFLARE_TUNNEL_TOKEN:eyJhIjoiZDkyOTQxODhjNDE3ZTFmMTZjZDk0ZjY5ZGU3ZDU3M2UiLCJ0IjoiNDNlNWM2MmEtN2I5Yy00Njg5LWFmNmEtYWUwYmQyMWUxY2UxIiwicyI6IlpUSmtNbUZqWVRjdE1XSXhOQzAwTVRjNUxUaGhNbVF0TWpaaU16RmhZekl6TjJKaCJ9]
+qb-cloudflared  | 2026-02-12T08:48:49Z INF Generated Connector ID: 3f9b7c4a-2a9a-4737-9728-43aa7d3684e7
+qb-cloudflared  | 2026-02-12T08:48:49Z INF Initial protocol quic
+qb-cloudflared  | 2026-02-12T08:48:49Z INF ICMP proxy will use 172.18.0.12 as source for IPv4
+qb-cloudflared  | 2026-02-12T08:48:49Z INF ICMP proxy will use ::1 in zone lo as source for IPv6
+qb-cloudflared  | 2026-02-12T08:48:50Z INF Starting metrics server on 127.0.0.1:42627/metrics
+qb-cloudflared  | 2026/02/12 08:48:50 failed to sufficiently increase receive buffer size (was: 208 kiB, wanted: 7168 kiB, got: 416 kiB). See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes for details.
+qb-cloudflared  | 2026-02-12T08:48:50Z INF Registered tunnel connection connIndex=0 connection=f3b5b5ae-a0b6-4215-b2be-8e190606bdab event=0 ip=198.41.200.63 location=sjc07 protocol=quic
+qb-cloudflared  | 2026-02-12T08:48:50Z INF Updated to new configuration config="{\"ingress\":[{\"hostname\":\"quickbooks.wemakemarin.com\",\"service\":\"http://caddy:80\"},{\"service\":\"http_status:404\"}],\"warp-routing\":{\"enabled\":false}}" version=1
+qb-cloudflared  | 2026-02-12T08:48:50Z INF Registered tunnel connection connIndex=1 connection=6899ea73-4f08-4fe2-9974-f1dbe46c6fca event=0 ip=198.41.192.57 location=sjc06 protocol=quic
+qb-cloudflared  | 2026-02-12T08:48:51Z INF Registered tunnel connection connIndex=2 connection=850b8c7c-f317-4176-ae52-d89dc22b40af event=0 ip=198.41.192.107 location=sjc01 protocol=quic
+qb-cloudflared  | 2026-02-12T08:48:52Z INF Registered tunnel connection connIndex=3 connection=56f9882e-32e1-44db-9fa1-d01096bba5da event=0 ip=198.41.200.53 location=sjc05 protocol=quic
+qb-cloudflared  | 2026-02-12T08:49:24Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp: lookup caddy on 127.0.0.11:53: no such host" connIndex=1 event=1 ingressRule=0 originService=http://caddy:80
+qb-cloudflared  | 2026-02-12T08:49:24Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp: lookup caddy on 127.0.0.11:53: no such host" connIndex=1 dest=https://quickbooks.wemakemarin.com/ event=0 ip=198.41.192.57 type=http
+qb-cloudflared  | 2026-02-12T08:49:24Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp: lookup caddy on 127.0.0.11:53: no such host" connIndex=1 event=1 ingressRule=0 originService=http://caddy:80
+qb-cloudflared  | 2026-02-12T08:49:24Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp: lookup caddy on 127.0.0.11:53: no such host" connIndex=1 dest=https://quickbooks.wemakemarin.com/favicon.ico event=0 ip=198.41.192.57 type=http
+qb-n8n    | Initializing n8n process
+qb-n8n          | n8n ready on 0.0.0.0, port 5678
+qb-n8n          | Version: 1.58.0
+qb-n8n          | 
+qb-n8n          | Editor is now accessible via:
+qb-n8n          | https://quickbooks.wemakemarin.com:5678/n8n/
+qb-migration  | -- =====================================================
+qb-migration    | -- PART 1: EXTENSIONS AND ENUMS
+qb-migration    | -- =====================================================
+qb-migration    | 
+qb-migration    | -- Enable UUID extension
+qb-migration    | CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+qb-migration    | CREATE EXTENSION IF NOT EXISTS "pgcrypto"; -- For password hashing
+qb-migration    | CREATE EXTENSION IF NOT EXISTS "pg_stat_statements"; -- Query performance
+qb-migration    | 
+qb-migration    | -- Enum: User roles
+qb-migration    | CREATE TYPE user_role AS ENUM (
+qb-migration    |     'admin',
+qb-migration    |     'manager',
+qb-migration    |     'dispatcher',
+qb-migration    |     'field_supervisor',
+qb-migration    |     'technician',
+qb-migration    |     'accountant',
+qb-migration    |     'viewer'
+qb-migration    | );
+qb-migration    | 
+qb-migration    | -- Enum: Employment status
+qb-frontend   | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_48_49_143Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_48_51_165Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-caddy        | {"level":"info","ts":1770886130.2594824,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-migration    | CREATE TYPE employment_status AS ENUM (
+qb-caddy        | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_48_52_533Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_48_53_770Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_48_55_335Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_48_57_543Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_49_01_253Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_49_08_132Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_49_21_492Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_49_47_597Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_50_39_213Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend     | npm error   npm run
+qb-frontend     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_51_39_686Z-debug-0.log
+qb-frontend     | npm error Missing script: "development"
+qb-frontend     | npm error
+qb-frontend     | npm error To see a list of scripts, run:
+qb-frontend      | npm error   npm run
+qb-frontend      | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_52_40_161Z-debug-0.log
+qb-frontend      | npm error Missing script: "development"
+qb-frontend      | npm error
+qb-frontend      | npm error To see a list of scripts, run:
+qb-frontend      | npm error   npm run
+qb-frontend      | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_53_40_633Z-debug-0.log
+qb-frontend      | npm error Missing script: "development"
+qb-frontend      | npm error
+qb-frontend      | npm error To see a list of scripts, run:
+qb-frontend      | npm error   npm run
+qb-frontend      | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_54_41_102Z-debug-0.log
+qb-migration    |     'active',
+qb-migration     |     'inactive',
+qb-migration     |     'on_leave',
+qb-migration     |     'terminated',
+qb-migration     |     'onboarding'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Enum: Time entry types
+qb-postgres-n8n  | 
+qb-postgres-n8n  | PostgreSQL Database directory appears to contain a database; Skipping initialization
+qb-postgres-n8n  | 
+qb-postgres-n8n  | 2026-02-12 08:48:37.261 UTC [1] LOG:  starting PostgreSQL 17.7 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+qb-postgres-n8n  | 2026-02-12 08:48:37.261 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+qb-postgres-n8n  | 2026-02-12 08:48:37.262 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+qb-postgres-n8n  | 2026-02-12 08:48:37.263 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+qb-postgres-n8n  | 2026-02-12 08:48:37.268 UTC [29] LOG:  database system was shut down at 2026-02-12 08:47:46 UTC
+qb-postgres-n8n  | 2026-02-12 08:48:37.277 UTC [1] LOG:  database system is ready to accept connections
+qb-postgres-n8n  | 2026-02-12 08:53:37.365 UTC [27] LOG:  checkpoint starting: time
+qb-scheduler    | npm error Missing script: "start:scheduler:dev"
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-postgres-n8n  | 2026-02-12 08:53:37.371 UTC [27] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.007 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1B709C0, redo lsn=0/1B70968
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-scheduler     | npm error
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_28_505Z-debug-0.log
+qb-scheduler     | npm error Missing script: "start:scheduler:dev"
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-scheduler     | npm error
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_29_278Z-debug-0.log
+qb-scheduler     | npm error Missing script: "start:scheduler:dev"
+qb-caddy        | {"level":"info","ts":1770886131.5347502,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886132.610202,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-postgres-api  | 
+qb-postgres-api  | PostgreSQL Database directory appears to contain a database; Skipping initialization
+qb-postgres-api  | 
+qb-postgres-api  | 2026-02-12 08:48:37.259 UTC [1] LOG:  starting PostgreSQL 17.7 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+qb-postgres-api  | 2026-02-12 08:48:37.259 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+qb-postgres-api  | 2026-02-12 08:48:37.259 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+qb-postgres-api  | 2026-02-12 08:48:37.262 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+qb-postgres-api  | 2026-02-12 08:48:37.266 UTC [30] LOG:  database system was shut down at 2026-02-12 08:47:45 UTC
+qb-postgres-api  | 2026-02-12 08:48:37.277 UTC [1] LOG:  database system is ready to accept connections
+qb-postgres-api  | 2026-02-12 08:53:37.272 UTC [28] LOG:  checkpoint starting: time
+qb-postgres-api  | 2026-02-12 08:53:37.282 UTC [28] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.011 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1958D38, redo lsn=0/1958CE0
+qb-postgres-api  | 2026-02-12 08:55:29.383 UTC [335] ERROR:  functions in index expression must be marked IMMUTABLE
+qb-postgres-api  | 2026-02-12 08:55:29.383 UTC [335] STATEMENT:  -- CREATE NEW FILE: backend/migrations/001_initial_schema.sql
+qb-caddy         | {"level":"info","ts":1770886133.830198,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886135.9430382,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886139.4946816,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886146.2064216,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-migration     | CREATE TYPE time_entry_type AS ENUM (
+qb-migration     |     'clock_in',
+qb-migration     |     'clock_out',
+qb-migration     |     'break_start',
+qb-migration     |     'break_end',
+qb-migration     |     'lunch_start',
+qb-migration     |     'lunch_end',
+qb-migration     |     'travel_start',
+qb-migration     |     'travel_end'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Enum: Job status
+qb-migration     | CREATE TYPE job_status AS ENUM (
+qb-migration     |     'scheduled',
+qb-migration     |     'dispatched',
+qb-migration     |     'en_route',
+qb-migration     |     'on_site',
+qb-migration     |     'in_progress',
+qb-migration     |     'completed',
+qb-migration     |     'cancelled',
+qb-migration     |     'rescheduled',
+qb-migration     |     'pending_review'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 2: CORE AUTHENTICATION TABLES
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Users table (extends Supabase Auth or local auth)
+qb-migration     | CREATE TABLE IF NOT EXISTS users (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-migration     |     -- Core identity
+qb-migration     |     email VARCHAR(255) UNIQUE NOT NULL,
+qb-migration     |     phone VARCHAR(50),
+qb-migration     |     first_name VARCHAR(100) NOT NULL,
+qb-migration     |     last_name VARCHAR(100) NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Authentication (if not using Supabase)
+qb-migration     |     password_hash VARCHAR(255),
+qb-migration     |     auth_provider VARCHAR(50) DEFAULT 'local', -- local, supabase, google, etc.
+qb-migration     |     auth_provider_id VARCHAR(255), -- ID from external provider
+qb-migration     |     
+qb-migration     |     -- Profile
+qb-migration     |     avatar_url TEXT,
+qb-migration     |     timezone VARCHAR(100) DEFAULT 'America/New_York',
+qb-migration     |     locale VARCHAR(10) DEFAULT 'en-US',
+qb-migration     |     
+qb-migration     |     -- Status & Role
+qb-migration     |     role user_role NOT NULL DEFAULT 'technician',
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     email_verified BOOLEAN DEFAULT false,
+qb-migration     |     phone_verified BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Security
+qb-migration     |     mfa_enabled BOOLEAN DEFAULT false,
+qb-migration     |     mfa_secret VARCHAR(255),
+qb-migration     |     last_login_at TIMESTAMPTZ,
+qb-migration     |     last_login_ip INET,
+qb-migration     |     login_count INTEGER DEFAULT 0,
+qb-migration     |     password_changed_at TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     preferences JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     deleted_at TIMESTAMPTZ, -- Soft delete
+qb-migration     |     
+qb-migration     |     -- Constraints
+qb-migration     |     CONSTRAINT valid_email CHECK (email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$')
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Indexes
+qb-migration     | CREATE INDEX idx_users_email ON users(email) WHERE deleted_at IS NULL;
+qb-migration     | CREATE INDEX idx_users_role ON users(role) WHERE is_active = true;
+qb-migration     | CREATE INDEX idx_users_created_at ON users(created_at);
+qb-migration     | CREATE INDEX idx_users_deleted_at ON users(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-migration     | CREATE INDEX idx_users_name ON users(last_name, first_name);
+qb-migration     | CREATE INDEX idx_users_metadata_gin ON users USING GIN (metadata);
+qb-migration     | 
+qb-migration     | COMMENT ON TABLE users IS 'System users with authentication and profile information';
+qb-migration     | 
+qb-migration     | -- User sessions (for local auth or additional tracking)
+qb-migration     | CREATE TABLE IF NOT EXISTS user_sessions (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Session info
+qb-migration     |     token VARCHAR(500) UNIQUE NOT NULL,
+qb-migration     |     refresh_token VARCHAR(500) UNIQUE,
+qb-migration     |     
+qb-migration     |     -- Device info
+qb-migration     |     user_agent TEXT,
+qb-migration     |     ip_address INET,
+qb-migration     |     device_id VARCHAR(255),
+qb-migration     |     device_name VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     expires_at TIMESTAMPTZ NOT NULL,
+qb-migration     |     refresh_expires_at TIMESTAMPTZ,
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     last_activity_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     revoked_at TIMESTAMPTZ,
+qb-migration     |     revoked_reason VARCHAR(255)
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_user_sessions_user_id ON user_sessions(user_id);
+qb-migration     | CREATE INDEX idx_user_sessions_token ON user_sessions(token);
+qb-migration     | CREATE INDEX idx_user_sessions_expires ON user_sessions(expires_at) WHERE is_active = true;
+qb-migration     | CREATE INDEX idx_user_sessions_last_activity ON user_sessions(last_activity_at) WHERE is_active = true;
+qb-migration     | 
+qb-migration     | -- Password reset tokens
+qb-migration     | CREATE TABLE IF NOT EXISTS password_reset_tokens (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     token VARCHAR(255) UNIQUE NOT NULL,
+qb-migration     |     expires_at TIMESTAMPTZ NOT NULL,
+qb-migration     |     used_at TIMESTAMPTZ,
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     created_by_ip INET
+qb-migration     | );
+qb-frontend      | npm error Missing script: "development"
+qb-frontend      | npm error
+qb-frontend      | npm error To see a list of scripts, run:
+qb-frontend      | npm error   npm run
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_password_reset_tokens_token ON password_reset_tokens(token);
+qb-migration     | CREATE INDEX idx_password_reset_tokens_user ON password_reset_tokens(user_id);
+qb-migration     | CREATE INDEX idx_password_reset_tokens_expires ON password_reset_tokens(expires_at) WHERE used_at IS NULL;
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 3: EMPLOYEE MANAGEMENT
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Employees (extends users with job-specific fields)
+qb-migration     | CREATE TABLE IF NOT EXISTS employees (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     user_id UUID UNIQUE NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Employment details
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-frontend      | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_41_511Z-debug-0.log
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886159.2942407,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886185.2208793,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886236.6921396,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886296.9649363,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-postgres-api  | 	-- Initial Database Schema for Sister Service Dashboard
+qb-postgres-api  | 	-- Core tables for users, authentication, and basic business entities
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 1: EXTENSIONS AND ENUMS
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Enable UUID extension
+qb-postgres-api  | 	CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+qb-postgres-api  | 	CREATE EXTENSION IF NOT EXISTS "pgcrypto"; -- For password hashing
+qb-postgres-api  | 	CREATE EXTENSION IF NOT EXISTS "pg_stat_statements"; -- Query performance
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Enum: User roles
+qb-postgres-api  | 	CREATE TYPE user_role AS ENUM (
+qb-postgres-api  | 	    'admin',
+qb-migration     |     employee_number VARCHAR(50) UNIQUE,
+qb-migration     |     employment_status employment_status NOT NULL DEFAULT 'active',
+qb-migration     |     hire_date DATE NOT NULL DEFAULT CURRENT_DATE,
+qb-migration     |     termination_date DATE,
+qb-migration     |     
+qb-migration     |     -- Job details
+qb-migration     |     job_title VARCHAR(100),
+qb-migration     |     department VARCHAR(100),
+qb-migration     |     reports_to UUID REFERENCES employees(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Compensation
+qb-migration     |     pay_type VARCHAR(50) NOT NULL DEFAULT 'hourly', -- hourly, salary, contract
+qb-postgres-api  | 	    'manager',
+qb-postgres-api  | 	    'dispatcher',
+qb-postgres-api  | 	    'field_supervisor',
+qb-postgres-api  | 	    'technician',
+qb-postgres-api  | 	    'accountant',
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-scheduler     | npm error
+qb-postgres-api  | 	    'viewer'
+qb-migration     |     pay_rate DECIMAL(10,2),
+qb-postgres-api  | 	);
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-migration     |     pay_frequency VARCHAR(50) DEFAULT 'biweekly',
+qb-caddy         | {"level":"info","ts":1770886357.2892075,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886417.5873868,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886477.8577232,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | Error: adapting config using caddyfile: parsing caddyfile tokens for 'tls': getting module named 'dns.providers.cloudflare': module not registered: dns.providers.cloudflare, at /etc/caddy/Caddyfile:8
+qb-caddy         | {"level":"info","ts":1770886538.246021,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+qb-caddy         | {"level":"info","ts":1770886538.2484496,"msg":"adapted config to JSON","adapter":"caddyfile"}
+qb-caddy         | {"level":"warn","ts":1770886538.2484672,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/etc/caddy/Caddyfile","line":7}
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Enum: Employment status
+qb-postgres-api  | 	CREATE TYPE employment_status AS ENUM (
+qb-postgres-api  | 	    'active',
+qb-postgres-api  | 	    'inactive',
+qb-postgres-api  | 	    'on_leave',
+qb-postgres-api  | 	    'terminated',
+qb-postgres-api  | 	    'onboarding'
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Enum: Time entry types
+qb-postgres-api  | 	CREATE TYPE time_entry_type AS ENUM (
+qb-postgres-api  | 	    'clock_in',
+qb-postgres-api  | 	    'clock_out',
+qb-caddy         | {"level":"info","ts":1770886538.250659,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//localhost:2019","//[::1]:2019","//127.0.0.1:2019"]}
+qb-caddy         | {"level":"info","ts":1770886538.2516348,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
+qb-caddy         | {"level":"info","ts":1770886538.2517195,"logger":"http.auto_https","msg":"enabling automatic HTTP->HTTPS redirects","server_name":"srv0"}
+qb-caddy         | {"level":"warn","ts":1770886538.2517574,"logger":"http.auto_https","msg":"server is listening only on the HTTP port, so no automatic HTTPS will be applied to this server","server_name":"srv1","http_port":80}
+qb-caddy         | {"level":"info","ts":1770886538.2518144,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0xc000425880"}
+qb-caddy         | {"level":"info","ts":1770886538.2546082,"logger":"http","msg":"enabling HTTP/3 listener","addr":":443"}
+qb-caddy         | {"level":"info","ts":1770886538.2551625,"msg":"failed to sufficiently increase receive buffer size (was: 208 kiB, wanted: 7168 kiB, got: 416 kiB). See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes for details."}
+qb-caddy         | {"level":"info","ts":1770886538.2560754,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
+qb-caddy         | {"level":"info","ts":1770886538.2563562,"logger":"http.log","msg":"server running","name":"srv1","protocols":["h1","h2","h3"]}
+qb-caddy         | {"level":"info","ts":1770886538.2564642,"logger":"http","msg":"enabling automatic TLS certificate management","domains":["*.yourdomain.com","yourdomain.com"]}
+qb-caddy         | {"level":"info","ts":1770886538.2566752,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/data/caddy"}
+qb-caddy         | {"level":"info","ts":1770886538.2568452,"logger":"tls","msg":"finished cleaning storage units"}
+qb-caddy         | {"level":"info","ts":1770886538.257072,"logger":"tls.obtain","msg":"acquiring lock","identifier":"yourdomain.com"}
+qb-caddy         | {"level":"info","ts":1770886538.2570992,"logger":"tls.obtain","msg":"acquiring lock","identifier":"*.yourdomain.com"}
+qb-caddy         | {"level":"info","ts":1770886538.257246,"msg":"autosaved config (load with --resume flag)","file":"/config/caddy/autosave.json"}
+qb-caddy         | {"level":"info","ts":1770886538.2573206,"msg":"serving initial configuration"}
+qb-caddy         | {"level":"info","ts":1770886538.2583926,"logger":"tls.obtain","msg":"lock acquired","identifier":"yourdomain.com"}
+qb-caddy         | {"level":"info","ts":1770886538.258582,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"yourdomain.com"}
+qb-caddy         | {"level":"info","ts":1770886538.2590218,"logger":"tls.obtain","msg":"lock acquired","identifier":"*.yourdomain.com"}
+qb-caddy         | {"level":"info","ts":1770886538.259121,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"*.yourdomain.com"}
+qb-caddy         | {"level":"info","ts":1770886538.6125708,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["yourdomain.com"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+qb-caddy         | {"level":"info","ts":1770886538.6126053,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["yourdomain.com"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+qb-caddy         | {"level":"info","ts":1770886538.6126568,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/3055917946","account_contact":[]}
+qb-caddy         | {"level":"info","ts":1770886538.7017646,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["*.yourdomain.com"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+qb-caddy         | {"level":"info","ts":1770886538.701794,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["*.yourdomain.com"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+qb-caddy         | {"level":"info","ts":1770886538.7018223,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/3055917966","account_contact":[]}
+qb-caddy         | {"level":"info","ts":1770886538.8214595,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"yourdomain.com","challenge_type":"http-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+qb-caddy         | {"level":"error","ts":1770886539.1207244,"logger":"tls.obtain","msg":"could not get certificate from issuer","identifier":"*.yourdomain.com","issuer":"acme-v02.api.letsencrypt.org-directory","error":"[*.yourdomain.com] solving challenges: *.yourdomain.com: no solvers available for remaining challenges (configured=[http-01 tls-alpn-01] offered=[dns-01] remaining=[dns-01]) (order=https://acme-v02.api.letsencrypt.org/acme/order/3055917966/479421171316) (ca=https://acme-v02.api.letsencrypt.org/directory)"}
+qb-caddy         | {"level":"error","ts":1770886539.1207907,"logger":"tls.obtain","msg":"will retry","error":"[*.yourdomain.com] Obtain: [*.yourdomain.com] solving challenges: *.yourdomain.com: no solvers available for remaining challenges (configured=[http-01 tls-alpn-01] offered=[dns-01] remaining=[dns-01]) (order=https://acme-v02.api.letsencrypt.org/acme/order/3055917966/479421171316) (ca=https://acme-v02.api.letsencrypt.org/directory)","attempt":1,"retrying_in":60,"elapsed":0.861756629,"max_duration":2592000}
+qb-caddy         | {"level":"error","ts":1770886540.0653267,"logger":"http.acme_client","msg":"challenge failed","identifier":"yourdomain.com","challenge_type":"http-01","problem":{"type":"urn:ietf:params:acme:error:unauthorized","title":"","detail":"192.124.249.140: Invalid response from https://www.bedpage.com/404: 307","instance":"","subproblems":[]}}
+qb-caddy         | {"level":"error","ts":1770886540.065384,"logger":"http.acme_client","msg":"validating authorization","identifier":"yourdomain.com","problem":{"type":"urn:ietf:params:acme:error:unauthorized","title":"","detail":"192.124.249.140: Invalid response from https://www.bedpage.com/404: 307","instance":"","subproblems":[]},"order":"https://acme-v02.api.letsencrypt.org/acme/order/3055917946/479421170676","attempt":1,"max_attempts":3}
+qb-caddy         | {"level":"info","ts":1770886541.2646182,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"yourdomain.com","challenge_type":"tls-alpn-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+qb-caddy         | {"level":"error","ts":1770886541.60992,"logger":"http.acme_client","msg":"challenge failed","identifier":"yourdomain.com","challenge_type":"tls-alpn-01","problem":{"type":"urn:ietf:params:acme:error:tls","title":"","detail":"192.124.249.6: remote error: tls: no application protocol","instance":"","subproblems":[]}}
+qb-caddy         | {"level":"error","ts":1770886541.609954,"logger":"http.acme_client","msg":"validating authorization","identifier":"yourdomain.com","problem":{"type":"urn:ietf:params:acme:error:tls","title":"","detail":"192.124.249.6: remote error: tls: no application protocol","instance":"","subproblems":[]},"order":"https://acme-v02.api.letsencrypt.org/acme/order/3055917946/479421180416","attempt":2,"max_attempts":3}
+qb-caddy         | {"level":"error","ts":1770886541.609985,"logger":"tls.obtain","msg":"could not get certificate from issuer","identifier":"yourdomain.com","issuer":"acme-v02.api.letsencrypt.org-directory","error":"HTTP 400 urn:ietf:params:acme:error:tls - 192.124.249.6: remote error: tls: no application protocol"}
+qb-caddy         | {"level":"error","ts":1770886541.6100285,"logger":"tls.obtain","msg":"will retry","error":"[yourdomain.com] Obtain: [yourdomain.com] solving challenge: yourdomain.com: [yourdomain.com] authorization failed: HTTP 400 urn:ietf:params:acme:error:tls - 192.124.249.6: remote error: tls: no application protocol (ca=https://acme-v02.api.letsencrypt.org/directory)","attempt":1,"retrying_in":60,"elapsed":3.351606735,"max_duration":2592000}
+qb-postgres-api  | 	    'break_start',
+qb-postgres-api  | 	    'break_end',
+qb-postgres-api  | 	    'lunch_start',
+qb-postgres-api  | 	    'lunch_end',
+qb-postgres-api  | 	    'travel_start',
+qb-postgres-api  | 	    'travel_end'
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Enum: Job status
+qb-postgres-api  | 	CREATE TYPE job_status AS ENUM (
+qb-postgres-api  | 	    'scheduled',
+qb-postgres-api  | 	    'dispatched',
+qb-postgres-api  | 	    'en_route',
+qb-postgres-api  | 	    'on_site',
+qb-postgres-api  | 	    'in_progress',
+qb-postgres-api  | 	    'completed',
+qb-postgres-api  | 	    'cancelled',
+qb-postgres-api  | 	    'rescheduled',
+qb-postgres-api  | 	    'pending_review'
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 2: CORE AUTHENTICATION TABLES
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Users table (extends Supabase Auth or local auth)
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS users (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Core identity
+qb-postgres-api  | 	    email VARCHAR(255) UNIQUE NOT NULL,
+qb-postgres-api  | 	    phone VARCHAR(50),
+qb-postgres-api  | 	    first_name VARCHAR(100) NOT NULL,
+qb-postgres-api  | 	    last_name VARCHAR(100) NOT NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Authentication (if not using Supabase)
+qb-postgres-api  | 	    password_hash VARCHAR(255),
+qb-postgres-api  | 	    auth_provider VARCHAR(50) DEFAULT 'local', -- local, supabase, google, etc.
+qb-postgres-api  | 	    auth_provider_id VARCHAR(255), -- ID from external provider
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Profile
+qb-postgres-api  | 	    avatar_url TEXT,
+qb-postgres-api  | 	    timezone VARCHAR(100) DEFAULT 'America/New_York',
+qb-postgres-api  | 	    locale VARCHAR(10) DEFAULT 'en-US',
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Status & Role
+qb-postgres-api  | 	    role user_role NOT NULL DEFAULT 'technician',
+qb-postgres-api  | 	    is_active BOOLEAN DEFAULT true,
+qb-postgres-api  | 	    email_verified BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    phone_verified BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Security
+qb-postgres-api  | 	    mfa_enabled BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    mfa_secret VARCHAR(255),
+qb-postgres-api  | 	    last_login_at TIMESTAMPTZ,
+qb-postgres-api  | 	    last_login_ip INET,
+qb-postgres-api  | 	    login_count INTEGER DEFAULT 0,
+qb-postgres-api  | 	    password_changed_at TIMESTAMPTZ,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Metadata
+qb-postgres-api  | 	    preferences JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    deleted_at TIMESTAMPTZ, -- Soft delete
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Constraints
+qb-postgres-api  | 	    CONSTRAINT valid_email CHECK (email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$')
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Indexes
+qb-postgres-api  | 	CREATE INDEX idx_users_email ON users(email) WHERE deleted_at IS NULL;
+qb-postgres-api  | 	CREATE INDEX idx_users_role ON users(role) WHERE is_active = true;
+qb-postgres-api  | 	CREATE INDEX idx_users_created_at ON users(created_at);
+qb-postgres-api  | 	CREATE INDEX idx_users_deleted_at ON users(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-postgres-api  | 	CREATE INDEX idx_users_name ON users(last_name, first_name);
+qb-postgres-api  | 	CREATE INDEX idx_users_metadata_gin ON users USING GIN (metadata);
+qb-postgres-api  | 	
+qb-postgres-api  | 	COMMENT ON TABLE users IS 'System users with authentication and profile information';
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- User sessions (for local auth or additional tracking)
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS user_sessions (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Session info
+qb-postgres-api  | 	    token VARCHAR(500) UNIQUE NOT NULL,
+qb-postgres-api  | 	    refresh_token VARCHAR(500) UNIQUE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Device info
+qb-postgres-api  | 	    user_agent TEXT,
+qb-postgres-api  | 	    ip_address INET,
+qb-postgres-api  | 	    device_id VARCHAR(255),
+qb-postgres-api  | 	    device_name VARCHAR(255),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    expires_at TIMESTAMPTZ NOT NULL,
+qb-postgres-api  | 	    refresh_expires_at TIMESTAMPTZ,
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    last_activity_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Status
+qb-postgres-api  | 	    is_active BOOLEAN DEFAULT true,
+qb-postgres-api  | 	    revoked_at TIMESTAMPTZ,
+qb-postgres-api  | 	    revoked_reason VARCHAR(255)
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_user_sessions_user_id ON user_sessions(user_id);
+qb-postgres-api  | 	CREATE INDEX idx_user_sessions_token ON user_sessions(token);
+qb-postgres-api  | 	CREATE INDEX idx_user_sessions_expires ON user_sessions(expires_at) WHERE is_active = true;
+qb-postgres-api  | 	CREATE INDEX idx_user_sessions_last_activity ON user_sessions(last_activity_at) WHERE is_active = true;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Password reset tokens
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS password_reset_tokens (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    token VARCHAR(255) UNIQUE NOT NULL,
+qb-postgres-api  | 	    expires_at TIMESTAMPTZ NOT NULL,
+qb-postgres-api  | 	    used_at TIMESTAMPTZ,
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    created_by_ip INET
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_password_reset_tokens_token ON password_reset_tokens(token);
+qb-postgres-api  | 	CREATE INDEX idx_password_reset_tokens_user ON password_reset_tokens(user_id);
+qb-postgres-api  | 	CREATE INDEX idx_password_reset_tokens_expires ON password_reset_tokens(expires_at) WHERE used_at IS NULL;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 3: EMPLOYEE MANAGEMENT
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Employees (extends users with job-specific fields)
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS employees (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    user_id UUID UNIQUE NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Employment details
+qb-postgres-api  | 	    employee_number VARCHAR(50) UNIQUE,
+qb-postgres-api  | 	    employment_status employment_status NOT NULL DEFAULT 'active',
+qb-postgres-api  | 	    hire_date DATE NOT NULL DEFAULT CURRENT_DATE,
+qb-postgres-api  | 	    termination_date DATE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Job details
+qb-postgres-api  | 	    job_title VARCHAR(100),
+qb-postgres-api  | 	    department VARCHAR(100),
+qb-postgres-api  | 	    reports_to UUID REFERENCES employees(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Compensation
+qb-postgres-api  | 	    pay_type VARCHAR(50) NOT NULL DEFAULT 'hourly', -- hourly, salary, contract
+qb-postgres-api  | 	    pay_rate DECIMAL(10,2),
+qb-postgres-api  | 	    pay_frequency VARCHAR(50) DEFAULT 'biweekly',
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Work details
+qb-postgres-api  | 	    default_location_id UUID, -- References locations table (created later)
+qb-postgres-api  | 	    work_phone VARCHAR(50),
+qb-postgres-api  | 	    work_email VARCHAR(255),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Skills and certifications
+qb-postgres-api  | 	    skills TEXT[],
+qb-postgres-api  | 	    certifications JSONB DEFAULT '[]'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Preferences
+qb-postgres-api  | 	    preferences JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     -- Work details
+qb-migration     |     default_location_id UUID, -- References locations table (created later)
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_30_191Z-debug-0.log
+qb-scheduler     | npm error Missing script: "start:scheduler:dev"
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-scheduler     | npm error
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_31_087Z-debug-0.log
+qb-scheduler     | npm error Missing script: "start:scheduler:dev"
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-scheduler     | npm error
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_employees_user_id ON employees(user_id);
+qb-postgres-api  | 	CREATE INDEX idx_employees_status ON employees(employment_status);
+qb-postgres-api  | 	CREATE INDEX idx_employees_reports_to ON employees(reports_to);
+qb-postgres-api  | 	CREATE INDEX idx_employees_employee_number ON employees(employee_number);
+qb-postgres-api  | 	CREATE INDEX idx_employees_skills_gin ON employees USING GIN (skills);
+qb-postgres-api  | 	CREATE INDEX idx_employees_certifications_gin ON employees USING GIN (certifications);
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_32_439Z-debug-0.log
+qb-scheduler     | npm error Missing script: "start:scheduler:dev"
+qb-migration     |     work_phone VARCHAR(50),
+qb-migration     |     work_email VARCHAR(255),
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-scheduler     | npm error
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_34_607Z-debug-0.log
+qb-scheduler     | npm error Missing script: "start:scheduler:dev"
+qb-scheduler     | npm error
+qb-scheduler     | npm error Did you mean this?
+qb-migration     |     
+qb-migration     |     -- Skills and certifications
+qb-migration     |     skills TEXT[],
+qb-migration     |     certifications JSONB DEFAULT '[]'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Preferences
+qb-migration     |     preferences JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_employees_user_id ON employees(user_id);
+qb-migration     | CREATE INDEX idx_employees_status ON employees(employment_status);
+qb-migration     | CREATE INDEX idx_employees_reports_to ON employees(reports_to);
+qb-migration     | CREATE INDEX idx_employees_employee_number ON employees(employee_number);
+qb-postgres-api  | 	
+qb-scheduler     | npm error   npm run start:scheduler # run the "start:scheduler" package script
+qb-postgres-api  | 	COMMENT ON TABLE employees IS 'Employee-specific information extending users table';
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 4: CUSTOMER MANAGEMENT
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Customers
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS customers (
+qb-scheduler     | npm error
+qb-scheduler     | npm error To see a list of scripts, run:
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Core info
+qb-postgres-api  | 	    company_name VARCHAR(255),
+qb-postgres-api  | 	    display_name VARCHAR(500) NOT NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Contact info
+qb-postgres-api  | 	    email VARCHAR(255),
+qb-postgres-api  | 	    phone VARCHAR(50),
+qb-postgres-api  | 	    mobile VARCHAR(50),
+qb-postgres-api  | 	    fax VARCHAR(50),
+qb-postgres-api  | 	    website VARCHAR(255),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Address
+qb-migration     | CREATE INDEX idx_employees_skills_gin ON employees USING GIN (skills);
+qb-migration     | CREATE INDEX idx_employees_certifications_gin ON employees USING GIN (certifications);
+qb-postgres-api  | 	    address_line1 VARCHAR(255),
+qb-migration     | 
+qb-postgres-api  | 	    address_line2 VARCHAR(255),
+qb-postgres-api  | 	    city VARCHAR(100),
+qb-postgres-api  | 	    state VARCHAR(50),
+qb-postgres-api  | 	    postal_code VARCHAR(20),
+qb-postgres-api  | 	    country VARCHAR(100) DEFAULT 'USA',
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Billing
+qb-postgres-api  | 	    billing_address_same BOOLEAN DEFAULT true,
+qb-postgres-api  | 	    billing_address_line1 VARCHAR(255),
+qb-postgres-api  | 	    billing_address_line2 VARCHAR(255),
+qb-postgres-api  | 	    billing_city VARCHAR(100),
+qb-postgres-api  | 	    billing_state VARCHAR(50),
+qb-postgres-api  | 	    billing_postal_code VARCHAR(20),
+qb-postgres-api  | 	    billing_country VARCHAR(100) DEFAULT 'USA',
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Business info
+qb-postgres-api  | 	    tax_id VARCHAR(100),
+qb-postgres-api  | 	    business_type VARCHAR(100),
+qb-postgres-api  | 	    customer_type VARCHAR(50), -- residential, commercial, industrial
+qb-postgres-api  | 	    source VARCHAR(50), -- referral, website, phone, etc.
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Status
+qb-postgres-api  | 	    is_active BOOLEAN DEFAULT true,
+qb-postgres-api  | 	    is_deleted BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- QuickBooks sync
+qb-postgres-api  | 	    qb_id VARCHAR(255),
+qb-postgres-api  | 	    qb_sync_token VARCHAR(255),
+qb-postgres-api  | 	    qb_synced_at TIMESTAMPTZ,
+qb-postgres-api  | 	    qb_raw_data JSONB, -- Raw QuickBooks response
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Notes and metadata
+qb-postgres-api  | 	    notes TEXT,
+qb-migration     | COMMENT ON TABLE employees IS 'Employee-specific information extending users table';
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 4: CUSTOMER MANAGEMENT
+qb-migration     | -- =====================================================
+qb-scheduler     | npm error   npm run
+qb-scheduler     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_38_320Z-debug-0.log
+qb-migration     | 
+qb-migration     | -- Customers
+qb-migration     | CREATE TABLE IF NOT EXISTS customers (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Audit
+qb-postgres-api  | 	    created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    deleted_at TIMESTAMPTZ,
+qb-migration     |     -- Core info
+qb-migration     |     company_name VARCHAR(255),
+qb-migration     |     display_name VARCHAR(500) NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Contact info
+qb-migration     |     email VARCHAR(255),
+qb-migration     |     phone VARCHAR(50),
+qb-migration     |     mobile VARCHAR(50),
+qb-migration     |     fax VARCHAR(50),
+qb-migration     |     website VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Address
+qb-migration     |     address_line1 VARCHAR(255),
+qb-migration     |     address_line2 VARCHAR(255),
+qb-migration     |     city VARCHAR(100),
+qb-migration     |     state VARCHAR(50),
+qb-migration     |     postal_code VARCHAR(20),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    CONSTRAINT customers_qb_id_unique UNIQUE (qb_id)
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_customers_company_name ON customers(company_name);
+qb-postgres-api  | 	CREATE INDEX idx_customers_display_name ON customers(display_name);
+qb-postgres-api  | 	CREATE INDEX idx_customers_email ON customers(email);
+qb-postgres-api  | 	CREATE INDEX idx_customers_phone ON customers(phone);
+qb-postgres-api  | 	CREATE INDEX idx_customers_city_state ON customers(city, state);
+qb-postgres-api  | 	CREATE INDEX idx_customers_qb_id ON customers(qb_id) WHERE qb_id IS NOT NULL;
+qb-postgres-api  | 	CREATE INDEX idx_customers_active ON customers(is_active) WHERE is_deleted = false;
+qb-postgres-api  | 	CREATE INDEX idx_customers_deleted ON customers(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-postgres-api  | 	CREATE INDEX idx_customers_created_at ON customers(created_at);
+qb-postgres-api  | 	CREATE INDEX idx_customers_metadata_gin ON customers USING GIN (metadata);
+qb-postgres-api  | 	CREATE INDEX idx_customers_qb_raw_gin ON customers USING GIN (qb_raw_data) WHERE qb_raw_data IS NOT NULL;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Customer contacts
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS customer_contacts (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    customer_id UUID NOT NULL REFERENCES customers(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Contact info
+qb-postgres-api  | 	    first_name VARCHAR(100) NOT NULL,
+qb-postgres-api  | 	    last_name VARCHAR(100) NOT NULL,
+qb-postgres-api  | 	    email VARCHAR(255),
+qb-postgres-api  | 	    phone VARCHAR(50),
+qb-postgres-api  | 	    mobile VARCHAR(50),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Role
+qb-postgres-api  | 	    title VARCHAR(100),
+qb-postgres-api  | 	    department VARCHAR(100),
+qb-postgres-api  | 	    is_primary BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    is_billing_contact BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    is_service_contact BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Preferences
+qb-postgres-api  | 	    preferred_contact_method VARCHAR(50), -- email, phone, sms
+qb-postgres-api  | 	    preferred_language VARCHAR(10) DEFAULT 'en',
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Status
+qb-postgres-api  | 	    is_active BOOLEAN DEFAULT true,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Metadata
+qb-postgres-api  | 	    notes TEXT,
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Audit
+qb-postgres-api  | 	    created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_customer_contacts_customer ON customer_contacts(customer_id);
+qb-postgres-api  | 	CREATE INDEX idx_customer_contacts_email ON customer_contacts(email);
+qb-postgres-api  | 	CREATE INDEX idx_customer_contacts_name ON customer_contacts(last_name, first_name);
+qb-postgres-api  | 	CREATE INDEX idx_customer_contacts_primary ON customer_contacts(customer_id) WHERE is_primary = true;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Customer locations (job sites)
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS customer_locations (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    customer_id UUID NOT NULL REFERENCES customers(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    location_name VARCHAR(255) NOT NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Address
+qb-postgres-api  | 	    address_line1 VARCHAR(255) NOT NULL,
+qb-postgres-api  | 	    address_line2 VARCHAR(255),
+qb-postgres-api  | 	    city VARCHAR(100) NOT NULL,
+qb-postgres-api  | 	    state VARCHAR(50) NOT NULL,
+qb-postgres-api  | 	    postal_code VARCHAR(20) NOT NULL,
+qb-postgres-api  | 	    country VARCHAR(100) DEFAULT 'USA',
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Coordinates
+qb-postgres-api  | 	    latitude DECIMAL(10,8),
+qb-postgres-api  | 	    longitude DECIMAL(11,8),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Access info
+qb-postgres-api  | 	    access_code VARCHAR(100),
+qb-postgres-api  | 	    access_instructions TEXT,
+qb-postgres-api  | 	    parking_info TEXT,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Site details
+qb-postgres-api  | 	    square_footage INTEGER,
+qb-postgres-api  | 	    number_of_rooms INTEGER,
+qb-postgres-api  | 	    number_of_bathrooms INTEGER,
+qb-postgres-api  | 	    floor_type VARCHAR(100),
+qb-postgres-api  | 	    special_requirements TEXT,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Status
+qb-postgres-api  | 	    is_active BOOLEAN DEFAULT true,
+qb-postgres-api  | 	    is_default BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Metadata
+qb-postgres-api  | 	    notes TEXT,
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Audit
+qb-postgres-api  | 	    created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_customer_locations_customer ON customer_locations(customer_id);
+qb-postgres-api  | 	CREATE INDEX idx_customer_locations_city_state ON customer_locations(city, state);
+qb-postgres-api  | 	CREATE INDEX idx_customer_locations_coords ON customer_locations(latitude, longitude);
+qb-postgres-api  | 	CREATE INDEX idx_customer_locations_default ON customer_locations(customer_id) WHERE is_default = true;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 5: TIME CLOCK SYSTEM
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Time clock entries
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS time_clock_entries (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    employee_id UUID NOT NULL REFERENCES employees(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Entry details
+qb-postgres-api  | 	    entry_type time_entry_type NOT NULL,
+qb-postgres-api  | 	    entry_time TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Location (where they clocked in/out)
+qb-postgres-api  | 	    latitude DECIMAL(10,8),
+qb-postgres-api  | 	    longitude DECIMAL(11,8),
+qb-postgres-api  | 	    location_name VARCHAR(255),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Device info
+qb-postgres-api  | 	    device_type VARCHAR(50), -- mobile, web, kiosk
+qb-postgres-api  | 	    device_id VARCHAR(255),
+qb-postgres-api  | 	    ip_address INET,
+qb-postgres-api  | 	    user_agent TEXT,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Related entities
+qb-postgres-api  | 	    job_id UUID, -- References jobs table (created later)
+qb-postgres-api  | 	    customer_location_id UUID REFERENCES customer_locations(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Approval
+qb-postgres-api  | 	    approved_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    approved_at TIMESTAMPTZ,
+qb-postgres-api  | 	    approval_status VARCHAR(50) DEFAULT 'pending', -- pending, approved, rejected
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Adjustments
+qb-postgres-api  | 	    adjusted_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     country VARCHAR(100) DEFAULT 'USA',
+qb-migration     |     
+qb-postgres-api  | 	    adjusted_at TIMESTAMPTZ,
+qb-postgres-api  | 	    adjustment_reason TEXT,
+qb-postgres-api  | 	    original_entry_time TIMESTAMPTZ,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Metadata
+qb-postgres-api  | 	    notes TEXT,
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_employee ON time_clock_entries(employee_id);
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_entry_time ON time_clock_entries(entry_time);
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_entry_type ON time_clock_entries(entry_type);
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_job ON time_clock_entries(job_id);
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_approval_status ON time_clock_entries(approval_status);
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_location ON time_clock_entries(latitude, longitude);
+qb-migration     |     -- Billing
+qb-migration     |     billing_address_same BOOLEAN DEFAULT true,
+qb-migration     |     billing_address_line1 VARCHAR(255),
+qb-migration     |     billing_address_line2 VARCHAR(255),
+qb-migration     |     billing_city VARCHAR(100),
+qb-migration     |     billing_state VARCHAR(50),
+qb-migration     |     billing_postal_code VARCHAR(20),
+qb-migration     |     billing_country VARCHAR(100) DEFAULT 'USA',
+qb-migration     |     
+qb-migration     |     -- Business info
+qb-migration     |     tax_id VARCHAR(100),
+qb-migration     |     business_type VARCHAR(100),
+qb-postgres-api  | 	CREATE INDEX idx_time_clock_employee_date ON time_clock_entries(employee_id, DATE(entry_time));
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Time off requests
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS time_off_requests (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    employee_id UUID NOT NULL REFERENCES employees(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Request details
+qb-migration     |     customer_type VARCHAR(50), -- residential, commercial, industrial
+qb-migration     |     source VARCHAR(50), -- referral, website, phone, etc.
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     is_deleted BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- QuickBooks sync
+qb-migration     |     qb_id VARCHAR(255),
+qb-migration     |     qb_sync_token VARCHAR(255),
+qb-migration     |     qb_synced_at TIMESTAMPTZ,
+qb-migration     |     qb_raw_data JSONB, -- Raw QuickBooks response
+qb-migration     |     
+qb-migration     |     -- Notes and metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     deleted_at TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     CONSTRAINT customers_qb_id_unique UNIQUE (qb_id)
+qb-migration     | );
+qb-postgres-api  | 	    request_type VARCHAR(50) NOT NULL, -- vacation, sick, personal, bereavement, jury_duty, etc.
+qb-postgres-api  | 	    start_date DATE NOT NULL,
+qb-postgres-api  | 	    end_date DATE NOT NULL,
+qb-postgres-api  | 	    hours_requested DECIMAL(5,2),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Reason
+qb-postgres-api  | 	    reason TEXT,
+qb-postgres-api  | 	    attachment_url TEXT,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Approval flow
+qb-postgres-api  | 	    status VARCHAR(50) NOT NULL DEFAULT 'pending', -- pending, approved, rejected, cancelled
+qb-postgres-api  | 	    requested_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    reviewed_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    reviewed_at TIMESTAMPTZ,
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_customers_company_name ON customers(company_name);
+qb-migration     | CREATE INDEX idx_customers_display_name ON customers(display_name);
+qb-migration     | CREATE INDEX idx_customers_email ON customers(email);
+qb-migration     | CREATE INDEX idx_customers_phone ON customers(phone);
+qb-migration     | CREATE INDEX idx_customers_city_state ON customers(city, state);
+qb-migration     | CREATE INDEX idx_customers_qb_id ON customers(qb_id) WHERE qb_id IS NOT NULL;
+qb-migration     | CREATE INDEX idx_customers_active ON customers(is_active) WHERE is_deleted = false;
+qb-migration     | CREATE INDEX idx_customers_deleted ON customers(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-migration     | CREATE INDEX idx_customers_created_at ON customers(created_at);
+qb-migration     | CREATE INDEX idx_customers_metadata_gin ON customers USING GIN (metadata);
+qb-migration     | CREATE INDEX idx_customers_qb_raw_gin ON customers USING GIN (qb_raw_data) WHERE qb_raw_data IS NOT NULL;
+qb-postgres-api  | 	    review_notes TEXT,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Metadata
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    CONSTRAINT valid_dates CHECK (end_date >= start_date)
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_time_off_requests_employee ON time_off_requests(employee_id);
+qb-postgres-api  | 	CREATE INDEX idx_time_off_requests_dates ON time_off_requests(start_date, end_date);
+qb-postgres-api  | 	CREATE INDEX idx_time_off_requests_status ON time_off_requests(status);
+qb-postgres-api  | 	CREATE INDEX idx_time_off_requests_employee_status ON time_off_requests(employee_id, status);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 6: INTERNAL NOTES SYSTEM
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Internal notes (polymorphic associations)
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS internal_notes (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Polymorphic association
+qb-postgres-api  | 	    entity_type VARCHAR(50) NOT NULL, -- customer, job, employee, invoice, etc.
+qb-postgres-api  | 	    entity_id UUID NOT NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Note content
+qb-postgres-api  | 	    content TEXT NOT NULL,
+qb-postgres-api  | 	    is_private BOOLEAN DEFAULT false, -- Only visible to certain roles
+qb-postgres-api  | 	    is_pinned BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Pinned notes
+qb-postgres-api  | 	    pinned_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    pinned_at TIMESTAMPTZ,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Mentions
+qb-postgres-api  | 	    mentions JSONB DEFAULT '[]'::jsonb, -- Array of user IDs mentioned
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Audit
+qb-postgres-api  | 	    created_by UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-postgres-api  | 	    updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-migration     | 
+qb-migration     | -- Customer contacts
+qb-migration     | CREATE TABLE IF NOT EXISTS customer_contacts (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     customer_id UUID NOT NULL REFERENCES customers(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Contact info
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    deleted_at TIMESTAMPTZ
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_internal_notes_entity ON internal_notes(entity_type, entity_id);
+qb-postgres-api  | 	CREATE INDEX idx_internal_notes_created_by ON internal_notes(created_by);
+qb-postgres-api  | 	CREATE INDEX idx_internal_notes_created_at ON internal_notes(created_at);
+qb-postgres-api  | 	CREATE INDEX idx_internal_notes_pinned ON internal_notes(is_pinned) WHERE is_pinned = true;
+qb-postgres-api  | 	CREATE INDEX idx_internal_notes_mentions_gin ON internal_notes USING GIN (mentions);
+qb-postgres-api  | 	CREATE INDEX idx_internal_notes_deleted ON internal_notes(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 7: AUDIT LOGGING
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Audit log for tracking all important changes
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS audit_logs (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Who
+qb-postgres-api  | 	    user_id UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    user_email VARCHAR(255),
+qb-postgres-api  | 	    impersonated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- What
+qb-postgres-api  | 	    action VARCHAR(100) NOT NULL, -- CREATE, UPDATE, DELETE, VIEW, EXPORT, etc.
+qb-postgres-api  | 	    entity_type VARCHAR(50) NOT NULL,
+qb-postgres-api  | 	    entity_id UUID,
+qb-postgres-api  | 	    entity_display_name VARCHAR(500),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Where
+qb-postgres-api  | 	    ip_address INET,
+qb-postgres-api  | 	    user_agent TEXT,
+qb-postgres-api  | 	    request_path VARCHAR(500),
+qb-postgres-api  | 	    request_method VARCHAR(10),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Before/After
+qb-postgres-api  | 	    old_values JSONB,
+qb-postgres-api  | 	    new_values JSONB,
+qb-migration     |     first_name VARCHAR(100) NOT NULL,
+qb-migration     |     last_name VARCHAR(100) NOT NULL,
+qb-migration     |     email VARCHAR(255),
+qb-migration     |     phone VARCHAR(50),
+qb-migration     |     mobile VARCHAR(50),
+qb-migration     |     
+qb-migration     |     -- Role
+qb-migration     |     title VARCHAR(100),
+qb-migration     |     department VARCHAR(100),
+qb-migration     |     is_primary BOOLEAN DEFAULT false,
+qb-migration     |     is_billing_contact BOOLEAN DEFAULT false,
+qb-migration     |     is_service_contact BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Preferences
+qb-migration     |     preferred_contact_method VARCHAR(50), -- email, phone, sms
+qb-migration     |     preferred_language VARCHAR(10) DEFAULT 'en',
+qb-migration     |     
+qb-migration     |     -- Status
+qb-postgres-api  | 	    diff JSONB,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Context
+qb-postgres-api  | 	    session_id UUID REFERENCES user_sessions(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    api_key_id VARCHAR(255),
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Metadata
+qb-postgres-api  | 	    metadata JSONB DEFAULT '{}'::jsonb,
+qb-postgres-api  | 	    
+qb-postgres-api  | 	    -- Temporal
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_user_id ON audit_logs(user_id);
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_entity ON audit_logs(entity_type, entity_id);
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_action ON audit_logs(action);
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_created_at ON audit_logs(created_at);
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_created_at_date ON audit_logs(DATE(created_at));
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_metadata_gin ON audit_logs USING GIN (metadata);
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_old_new_gin ON audit_logs USING GIN (old_values) WHERE old_values IS NOT NULL;
+qb-postgres-api  | 	CREATE INDEX idx_audit_logs_new_gin ON audit_logs USING GIN (new_values) WHERE new_values IS NOT NULL;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Partition by month for large installations (uncomment when ready)
+qb-postgres-api  | 	/*
+qb-postgres-api  | 	CREATE TABLE audit_logs_partitioned (LIKE audit_logs INCLUDING ALL) PARTITION BY RANGE (created_at);
+qb-postgres-api  | 	CREATE TABLE audit_logs_2024_01 PARTITION OF audit_logs_partitioned FOR VALUES FROM ('2024-01-01') TO ('2024-02-01');
+qb-postgres-api  | 	CREATE TABLE audit_logs_2024_02 PARTITION OF audit_logs_partitioned FOR VALUES FROM ('2024-02-01') TO ('2024-03-01');
+qb-postgres-api  | 	-- Add more partitions as needed
+qb-postgres-api  | 	*/
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 8: SYSTEM CONFIGURATION
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- System settings
+qb-postgres-api  | 	CREATE TABLE IF NOT EXISTS system_settings (
+qb-postgres-api  | 	    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-postgres-api  | 	    key VARCHAR(255) UNIQUE NOT NULL,
+qb-postgres-api  | 	    value JSONB NOT NULL,
+qb-postgres-api  | 	    description TEXT,
+qb-postgres-api  | 	    category VARCHAR(100) DEFAULT 'general',
+qb-postgres-api  | 	    is_encrypted BOOLEAN DEFAULT false,
+qb-postgres-api  | 	    
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_customer_contacts_customer ON customer_contacts(customer_id);
+qb-migration     | CREATE INDEX idx_customer_contacts_email ON customer_contacts(email);
+qb-migration     | CREATE INDEX idx_customer_contacts_name ON customer_contacts(last_name, first_name);
+qb-migration     | CREATE INDEX idx_customer_contacts_primary ON customer_contacts(customer_id) WHERE is_primary = true;
+qb-migration     | 
+qb-migration     | -- Customer locations (job sites)
+qb-migration     | CREATE TABLE IF NOT EXISTS customer_locations (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     customer_id UUID NOT NULL REFERENCES customers(id) ON DELETE CASCADE,
+qb-migration     |     location_name VARCHAR(255) NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Address
+qb-migration     |     address_line1 VARCHAR(255) NOT NULL,
+qb-migration     |     address_line2 VARCHAR(255),
+qb-migration     |     city VARCHAR(100) NOT NULL,
+qb-migration     |     state VARCHAR(50) NOT NULL,
+qb-migration     |     postal_code VARCHAR(20) NOT NULL,
+qb-migration     |     country VARCHAR(100) DEFAULT 'USA',
+qb-migration     |     
+qb-migration     |     -- Coordinates
+qb-migration     |     latitude DECIMAL(10,8),
+qb-migration     |     longitude DECIMAL(11,8),
+qb-migration     |     
+qb-migration     |     -- Access info
+qb-migration     |     access_code VARCHAR(100),
+qb-migration     |     access_instructions TEXT,
+qb-migration     |     parking_info TEXT,
+qb-migration     |     
+qb-migration     |     -- Site details
+qb-migration     |     square_footage INTEGER,
+qb-migration     |     number_of_rooms INTEGER,
+qb-migration     |     number_of_bathrooms INTEGER,
+qb-migration     |     floor_type VARCHAR(100),
+qb-migration     |     special_requirements TEXT,
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     is_default BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-postgres-api  | 	    -- Audit
+qb-postgres-api  | 	    updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-postgres-api  | 	    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-postgres-api  | 	    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	CREATE INDEX idx_system_settings_key ON system_settings(key);
+qb-postgres-api  | 	CREATE INDEX idx_system_settings_category ON system_settings(category);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Initial system settings
+qb-postgres-api  | 	INSERT INTO system_settings (key, value, description, category) VALUES
+qb-postgres-api  | 	('app.name', '"Sister Service Dashboard"', 'Application name', 'general'),
+qb-postgres-api  | 	('app.timezone', '"America/New_York"', 'Default timezone', 'general'),
+qb-postgres-api  | 	('app.date_format', '"MM/DD/YYYY"', 'Default date format', 'general'),
+qb-migration     | CREATE INDEX idx_customer_locations_customer ON customer_locations(customer_id);
+qb-migration     | CREATE INDEX idx_customer_locations_city_state ON customer_locations(city, state);
+qb-migration     | CREATE INDEX idx_customer_locations_coords ON customer_locations(latitude, longitude);
+qb-migration     | CREATE INDEX idx_customer_locations_default ON customer_locations(customer_id) WHERE is_default = true;
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 5: TIME CLOCK SYSTEM
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Time clock entries
+qb-migration     | CREATE TABLE IF NOT EXISTS time_clock_entries (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     employee_id UUID NOT NULL REFERENCES employees(id) ON DELETE CASCADE,
+qb-postgres-api  | 	('app.currency', '"USD"', 'Default currency', 'general'),
+qb-postgres-api  | 	('time_clock.grace_period_minutes', '5', 'Grace period for clock in/out', 'time_clock'),
+qb-postgres-api  | 	('time_clock.auto_approve_threshold_hours', '40', 'Hours threshold for auto-approval', 'time_clock'),
+qb-postgres-api  | 	('notifications.email_enabled', 'true', 'Enable email notifications', 'notifications'),
+qb-postgres-api  | 	('notifications.sms_enabled', 'false', 'Enable SMS notifications', 'notifications'),
+qb-postgres-api  | 	('quickbooks.sync_frequency_minutes', '60', 'QuickBooks sync frequency', 'integrations');
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 9: FUNCTIONS AND TRIGGERS
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Update timestamp function
+qb-postgres-api  | 	CREATE OR REPLACE FUNCTION update_updated_at_column()
+qb-postgres-api  | 	RETURNS TRIGGER AS $$
+qb-postgres-api  | 	BEGIN
+qb-postgres-api  | 	    NEW.updated_at = NOW();
+qb-postgres-api  | 	    RETURN NEW;
+qb-postgres-api  | 	END;
+qb-migration     |     
+qb-migration     |     -- Entry details
+qb-migration     |     entry_type time_entry_type NOT NULL,
+qb-migration     |     entry_time TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     -- Location (where they clocked in/out)
+qb-migration     |     latitude DECIMAL(10,8),
+qb-migration     |     longitude DECIMAL(11,8),
+qb-migration     |     location_name VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Device info
+qb-migration     |     device_type VARCHAR(50), -- mobile, web, kiosk
+qb-migration     |     device_id VARCHAR(255),
+qb-migration     |     ip_address INET,
+qb-migration     |     user_agent TEXT,
+qb-migration     |     
+qb-migration     |     -- Related entities
+qb-migration     |     job_id UUID, -- References jobs table (created later)
+qb-migration     |     customer_location_id UUID REFERENCES customer_locations(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Approval
+qb-migration     |     approved_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     approved_at TIMESTAMPTZ,
+qb-migration     |     approval_status VARCHAR(50) DEFAULT 'pending', -- pending, approved, rejected
+qb-migration     |     
+qb-migration     |     -- Adjustments
+qb-postgres-api  | 	$$ LANGUAGE plpgsql;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Apply to all tables with updated_at
+qb-postgres-api  | 	CREATE TRIGGER update_users_updated_at BEFORE UPDATE ON users
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_employees_updated_at BEFORE UPDATE ON employees
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_customers_updated_at BEFORE UPDATE ON customers
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_customer_contacts_updated_at BEFORE UPDATE ON customer_contacts
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_customer_locations_updated_at BEFORE UPDATE ON customer_locations
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_time_clock_entries_updated_at BEFORE UPDATE ON time_clock_entries
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_time_off_requests_updated_at BEFORE UPDATE ON time_off_requests
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	CREATE TRIGGER update_internal_notes_updated_at BEFORE UPDATE ON internal_notes
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Audit trigger function
+qb-postgres-api  | 	CREATE OR REPLACE FUNCTION audit_trigger_function()
+qb-postgres-api  | 	RETURNS TRIGGER AS $$
+qb-postgres-api  | 	DECLARE
+qb-postgres-api  | 	    v_old_values JSONB;
+qb-postgres-api  | 	    v_new_values JSONB;
+qb-postgres-api  | 	    v_diff JSONB;
+qb-postgres-api  | 	BEGIN
+qb-postgres-api  | 	    IF TG_OP = 'DELETE' THEN
+qb-postgres-api  | 	        v_old_values = to_jsonb(OLD);
+qb-postgres-api  | 	        INSERT INTO audit_logs (
+qb-postgres-api  | 	            user_id, 
+qb-postgres-api  | 	            action, 
+qb-postgres-api  | 	            entity_type, 
+qb-postgres-api  | 	            entity_id, 
+qb-postgres-api  | 	            entity_display_name,
+qb-postgres-api  | 	            old_values,
+qb-postgres-api  | 	            created_at
+qb-postgres-api  | 	        ) VALUES (
+qb-postgres-api  | 	            NULL, -- Set via application context
+qb-postgres-api  | 	            'DELETE',
+qb-postgres-api  | 	            TG_TABLE_NAME,
+qb-postgres-api  | 	            OLD.id,
+qb-migration     |     adjusted_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     adjusted_at TIMESTAMPTZ,
+qb-migration     |     adjustment_reason TEXT,
+qb-migration     |     original_entry_time TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_time_clock_employee ON time_clock_entries(employee_id);
+qb-migration     | CREATE INDEX idx_time_clock_entry_time ON time_clock_entries(entry_time);
+qb-migration     | CREATE INDEX idx_time_clock_entry_type ON time_clock_entries(entry_type);
+qb-migration     | CREATE INDEX idx_time_clock_job ON time_clock_entries(job_id);
+qb-migration     | CREATE INDEX idx_time_clock_approval_status ON time_clock_entries(approval_status);
+qb-migration     | CREATE INDEX idx_time_clock_location ON time_clock_entries(latitude, longitude);
+qb-migration     | CREATE INDEX idx_time_clock_employee_date ON time_clock_entries(employee_id, DATE(entry_time));
+qb-migration     | 
+qb-migration     | -- Time off requests
+qb-migration     | CREATE TABLE IF NOT EXISTS time_off_requests (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     employee_id UUID NOT NULL REFERENCES employees(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Request details
+qb-migration     |     request_type VARCHAR(50) NOT NULL, -- vacation, sick, personal, bereavement, jury_duty, etc.
+qb-migration     |     start_date DATE NOT NULL,
+qb-postgres-api  | 	            CASE 
+qb-postgres-api  | 	                WHEN TG_TABLE_NAME = 'users' THEN OLD.email
+qb-postgres-api  | 	                WHEN TG_TABLE_NAME = 'customers' THEN OLD.display_name
+qb-postgres-api  | 	                ELSE OLD.id::text
+qb-postgres-api  | 	            END,
+qb-postgres-api  | 	            v_old_values,
+qb-postgres-api  | 	            NOW()
+qb-postgres-api  | 	        );
+qb-postgres-api  | 	        RETURN OLD;
+qb-postgres-api  | 	    ELSIF TG_OP = 'INSERT' THEN
+qb-postgres-api  | 	        v_new_values = to_jsonb(NEW);
+qb-postgres-api  | 	        INSERT INTO audit_logs (
+qb-postgres-api  | 	            user_id,
+qb-postgres-api  | 	            action,
+qb-postgres-api  | 	            entity_type,
+qb-postgres-api  | 	            entity_id,
+qb-postgres-api  | 	            entity_display_name,
+qb-postgres-api  | 	            new_values,
+qb-postgres-api  | 	            created_at
+qb-postgres-api  | 	        ) VALUES (
+qb-postgres-api  | 	            NULL,
+qb-postgres-api  | 	            'INSERT',
+qb-postgres-api  | 	            TG_TABLE_NAME,
+qb-postgres-api  | 	            NEW.id,
+qb-postgres-api  | 	            CASE 
+qb-migration     |     end_date DATE NOT NULL,
+qb-migration     |     hours_requested DECIMAL(5,2),
+qb-migration     |     
+qb-migration     |     -- Reason
+qb-migration     |     reason TEXT,
+qb-migration     |     attachment_url TEXT,
+qb-migration     |     
+qb-migration     |     -- Approval flow
+qb-migration     |     status VARCHAR(50) NOT NULL DEFAULT 'pending', -- pending, approved, rejected, cancelled
+qb-migration     |     requested_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     reviewed_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     reviewed_at TIMESTAMPTZ,
+qb-migration     |     review_notes TEXT,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     CONSTRAINT valid_dates CHECK (end_date >= start_date)
+qb-postgres-api  | 	                WHEN TG_TABLE_NAME = 'users' THEN NEW.email
+qb-postgres-api  | 	                WHEN TG_TABLE_NAME = 'customers' THEN NEW.display_name
+qb-postgres-api  | 	                ELSE NEW.id::text
+qb-postgres-api  | 	            END,
+qb-postgres-api  | 	            v_new_values,
+qb-postgres-api  | 	            NOW()
+qb-postgres-api  | 	        );
+qb-postgres-api  | 	        RETURN NEW;
+qb-postgres-api  | 	    ELSIF TG_OP = 'UPDATE' THEN
+qb-postgres-api  | 	        v_old_values = to_jsonb(OLD);
+qb-postgres-api  | 	        v_new_values = to_jsonb(NEW);
+qb-postgres-api  | 	        
+qb-postgres-api  | 	        -- Only log if something actually changed
+qb-postgres-api  | 	        IF v_old_values != v_new_values THEN
+qb-postgres-api  | 	            INSERT INTO audit_logs (
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_time_off_requests_employee ON time_off_requests(employee_id);
+qb-migration     | CREATE INDEX idx_time_off_requests_dates ON time_off_requests(start_date, end_date);
+qb-migration     | CREATE INDEX idx_time_off_requests_status ON time_off_requests(status);
+qb-migration     | CREATE INDEX idx_time_off_requests_employee_status ON time_off_requests(employee_id, status);
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 6: INTERNAL NOTES SYSTEM
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Internal notes (polymorphic associations)
+qb-migration     | CREATE TABLE IF NOT EXISTS internal_notes (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-migration     |     -- Polymorphic association
+qb-migration     |     entity_type VARCHAR(50) NOT NULL, -- customer, job, employee, invoice, etc.
+qb-migration     |     entity_id UUID NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Note content
+qb-migration     |     content TEXT NOT NULL,
+qb-migration     |     is_private BOOLEAN DEFAULT false, -- Only visible to certain roles
+qb-migration     |     is_pinned BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Pinned notes
+qb-migration     |     pinned_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     pinned_at TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     -- Mentions
+qb-migration     |     mentions JSONB DEFAULT '[]'::jsonb, -- Array of user IDs mentioned
+qb-postgres-api  | 	                user_id,
+qb-postgres-api  | 	                action,
+qb-postgres-api  | 	                entity_type,
+qb-postgres-api  | 	                entity_id,
+qb-postgres-api  | 	                entity_display_name,
+qb-postgres-api  | 	                old_values,
+qb-postgres-api  | 	                new_values,
+qb-postgres-api  | 	                diff,
+qb-postgres-api  | 	                created_at
+qb-postgres-api  | 	            ) VALUES (
+qb-postgres-api  | 	                NULL,
+qb-postgres-api  | 	                'UPDATE',
+qb-postgres-api  | 	                TG_TABLE_NAME,
+qb-postgres-api  | 	                NEW.id,
+qb-postgres-api  | 	                CASE 
+qb-postgres-api  | 	                    WHEN TG_TABLE_NAME = 'users' THEN NEW.email
+qb-postgres-api  | 	                    WHEN TG_TABLE_NAME = 'customers' THEN NEW.display_name
+qb-postgres-api  | 	                    ELSE NEW.id::text
+qb-postgres-api  | 	                END,
+qb-postgres-api  | 	                v_old_values,
+qb-postgres-api  | 	                v_new_values,
+qb-postgres-api  | 	                jsonb_build_object(
+qb-postgres-api  | 	                    'changed_fields', (
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     deleted_at TIMESTAMPTZ
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_internal_notes_entity ON internal_notes(entity_type, entity_id);
+qb-migration     | CREATE INDEX idx_internal_notes_created_by ON internal_notes(created_by);
+qb-migration     | CREATE INDEX idx_internal_notes_created_at ON internal_notes(created_at);
+qb-migration     | CREATE INDEX idx_internal_notes_pinned ON internal_notes(is_pinned) WHERE is_pinned = true;
+qb-migration     | CREATE INDEX idx_internal_notes_mentions_gin ON internal_notes USING GIN (mentions);
+qb-migration     | CREATE INDEX idx_internal_notes_deleted ON internal_notes(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 7: AUDIT LOGGING
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-postgres-api  | 	                        SELECT jsonb_object_agg(key, jsonb_build_object('old', v_old_values->key, 'new', v_new_values->key))
+qb-postgres-api  | 	                        FROM jsonb_each(v_new_values)
+qb-postgres-api  | 	                        WHERE v_old_values->key IS DISTINCT FROM v_new_values->key
+qb-postgres-api  | 	                    )
+qb-postgres-api  | 	                ),
+qb-postgres-api  | 	                NOW()
+qb-postgres-api  | 	            );
+qb-postgres-api  | 	        END IF;
+qb-postgres-api  | 	        RETURN NEW;
+qb-postgres-api  | 	    END IF;
+qb-postgres-api  | 	    RETURN NULL;
+qb-postgres-api  | 	END;
+qb-postgres-api  | 	$$ LANGUAGE plpgsql;
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Apply audit triggers to important tables
+qb-postgres-api  | 	CREATE TRIGGER audit_users AFTER INSERT OR UPDATE OR DELETE ON users
+qb-migration     | -- Audit log for tracking all important changes
+qb-migration     | CREATE TABLE IF NOT EXISTS audit_logs (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-postgres-api  | 	CREATE TRIGGER audit_customers AFTER INSERT OR UPDATE OR DELETE ON customers
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-postgres-api  | 	CREATE TRIGGER audit_employees AFTER INSERT OR UPDATE OR DELETE ON employees
+qb-postgres-api  | 	    FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- PART 10: INITIAL DATA
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Create admin user (password: Admin123!)
+qb-postgres-api  | 	-- In production, this should be changed immediately
+qb-postgres-api  | 	INSERT INTO users (
+qb-postgres-api  | 	    id,
+qb-postgres-api  | 	    email,
+qb-postgres-api  | 	    first_name,
+qb-postgres-api  | 	    last_name,
+qb-postgres-api  | 	    password_hash,
+qb-postgres-api  | 	    role,
+qb-postgres-api  | 	    email_verified,
+qb-postgres-api  | 	    is_active
+qb-postgres-api  | 	) VALUES (
+qb-postgres-api  | 	    gen_random_uuid(),
+qb-postgres-api  | 	    'admin@sisterservice.com',
+qb-postgres-api  | 	    'System',
+qb-postgres-api  | 	    'Administrator',
+qb-postgres-api  | 	    crypt('Admin123!', gen_salt('bf')),
+qb-postgres-api  | 	    'admin',
+qb-migration     |     -- Who
+qb-migration     |     user_id UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     user_email VARCHAR(255),
+qb-migration     |     impersonated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- What
+qb-migration     |     action VARCHAR(100) NOT NULL, -- CREATE, UPDATE, DELETE, VIEW, EXPORT, etc.
+qb-migration     |     entity_type VARCHAR(50) NOT NULL,
+qb-migration     |     entity_id UUID,
+qb-migration     |     entity_display_name VARCHAR(500),
+qb-migration     |     
+qb-postgres-api  | 	    true,
+qb-postgres-api  | 	    true
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- Create corresponding employee record
+qb-postgres-api  | 	INSERT INTO employees (
+qb-postgres-api  | 	    user_id,
+qb-postgres-api  | 	    employee_number,
+qb-postgres-api  | 	    job_title,
+qb-postgres-api  | 	    department,
+qb-postgres-api  | 	    employment_status,
+qb-postgres-api  | 	    hire_date
+qb-postgres-api  | 	) VALUES (
+qb-postgres-api  | 	    (SELECT id FROM users WHERE email = 'admin@sisterservice.com'),
+qb-postgres-api  | 	    'ADMIN-001',
+qb-postgres-api  | 	    'System Administrator',
+qb-postgres-api  | 	    'IT',
+qb-postgres-api  | 	    'active',
+qb-postgres-api  | 	    CURRENT_DATE
+qb-postgres-api  | 	);
+qb-postgres-api  | 	
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	-- ROLLBACK INSTRUCTIONS
+qb-postgres-api  | 	-- =====================================================
+qb-postgres-api  | 	
+qb-postgres-api  | 	/*
+qb-postgres-api  | 	To rollback this migration:
+qb-migration     |     -- Where
+qb-migration     |     ip_address INET,
+qb-migration     |     user_agent TEXT,
+qb-migration     |     request_path VARCHAR(500),
+qb-migration     |     request_method VARCHAR(10),
+qb-migration     |     
+qb-migration     |     -- Before/After
+qb-migration     |     old_values JSONB,
+qb-migration     |     new_values JSONB,
+qb-migration     |     diff JSONB,
+qb-migration     |     
+qb-postgres-api  | 	
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS audit_users ON users;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS audit_customers ON customers;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS audit_employees ON employees;
+qb-postgres-api  | 	DROP FUNCTION IF EXISTS audit_trigger_function();
+qb-postgres-api  | 	
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_users_updated_at ON users;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_employees_updated_at ON employees;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_customers_updated_at ON customers;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_customer_contacts_updated_at ON customer_contacts;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_customer_locations_updated_at ON customer_locations;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_time_clock_entries_updated_at ON time_clock_entries;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_time_off_requests_updated_at ON time_off_requests;
+qb-postgres-api  | 	DROP TRIGGER IF EXISTS update_internal_notes_updated_at ON internal_notes;
+qb-postgres-api  | 	DROP FUNCTION IF EXISTS update_updated_at_column();
+qb-postgres-api  | 	
+qb-postgres-api  | 	DROP TABLE IF EXISTS system_settings;
+qb-postgres-api  | 	DROP TABLE IF EXISTS audit_logs;
+qb-postgres-api  | 	DROP TABLE IF EXISTS internal_notes;
+qb-postgres-api  | 	DROP TABLE IF EXISTS time_off_requests;
+qb-postgres-api  | 	DROP TABLE IF EXISTS time_clock_entries;
+qb-postgres-api  | 	DROP TABLE IF EXISTS customer_locations;
+qb-postgres-api  | 	DROP TABLE IF EXISTS customer_contacts;
+qb-postgres-api  | 	DROP TABLE IF EXISTS customers;
+qb-postgres-api  | 	DROP TABLE IF EXISTS employees;
+qb-postgres-api  | 	DROP TABLE IF EXISTS password_reset_tokens;
+qb-postgres-api  | 	DROP TABLE IF EXISTS user_sessions;
+qb-postgres-api  | 	DROP TABLE IF EXISTS users;
+qb-postgres-api  | 	
+qb-migration     |     -- Context
+qb-migration     |     session_id UUID REFERENCES user_sessions(id) ON DELETE SET NULL,
+qb-migration     |     api_key_id VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_audit_logs_user_id ON audit_logs(user_id);
+qb-migration     | CREATE INDEX idx_audit_logs_entity ON audit_logs(entity_type, entity_id);
+qb-migration     | CREATE INDEX idx_audit_logs_action ON audit_logs(action);
+qb-postgres-api  | 	DROP TYPE IF EXISTS job_status;
+qb-postgres-api  | 	DROP TYPE IF EXISTS time_entry_type;
+qb-postgres-api  | 	DROP TYPE IF EXISTS employment_status;
+qb-postgres-api  | 	DROP TYPE IF EXISTS user_role;
+qb-postgres-api  | 	
+qb-migration     | CREATE INDEX idx_audit_logs_created_at ON audit_logs(created_at);
+qb-migration     | CREATE INDEX idx_audit_logs_created_at_date ON audit_logs(DATE(created_at));
+qb-migration     | CREATE INDEX idx_audit_logs_metadata_gin ON audit_logs USING GIN (metadata);
+qb-migration     | CREATE INDEX idx_audit_logs_old_new_gin ON audit_logs USING GIN (old_values) WHERE old_values IS NOT NULL;
+qb-migration     | CREATE INDEX idx_audit_logs_new_gin ON audit_logs USING GIN (new_values) WHERE new_values IS NOT NULL;
+qb-migration     | 
+qb-migration     | -- Partition by month for large installations (uncomment when ready)
+qb-migration     | /*
+qb-migration     | CREATE TABLE audit_logs_partitioned (LIKE audit_logs INCLUDING ALL) PARTITION BY RANGE (created_at);
+qb-migration     | CREATE TABLE audit_logs_2024_01 PARTITION OF audit_logs_partitioned FOR VALUES FROM ('2024-01-01') TO ('2024-02-01');
+qb-migration     | CREATE TABLE audit_logs_2024_02 PARTITION OF audit_logs_partitioned FOR VALUES FROM ('2024-02-01') TO ('2024-03-01');
+qb-migration     | -- Add more partitions as needed
+qb-migration     | */
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-postgres-api  | 	DROP EXTENSION IF EXISTS "pg_stat_statements";
+qb-postgres-api  | 	DROP EXTENSION IF EXISTS "pgcrypto";
+qb-postgres-api  | 	DROP EXTENSION IF EXISTS "uuid-ossp";
+qb-postgres-api  | 	*/
+qb-postgres-api  | 	
+qb-postgres-api  | 	;
+qb-migration     | -- PART 8: SYSTEM CONFIGURATION
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- System settings
+qb-migration     | CREATE TABLE IF NOT EXISTS system_settings (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     key VARCHAR(255) UNIQUE NOT NULL,
+qb-migration     |     value JSONB NOT NULL,
+qb-migration     |     description TEXT,
+qb-migration     |     category VARCHAR(100) DEFAULT 'general',
+qb-migration     |     is_encrypted BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_system_settings_key ON system_settings(key);
+qb-migration     | CREATE INDEX idx_system_settings_category ON system_settings(category);
+qb-migration     | 
+qb-migration     | -- Initial system settings
+qb-migration     | INSERT INTO system_settings (key, value, description, category) VALUES
+qb-migration     | ('app.name', '"Sister Service Dashboard"', 'Application name', 'general'),
+qb-migration     | ('app.timezone', '"America/New_York"', 'Default timezone', 'general'),
+qb-migration     | ('app.date_format', '"MM/DD/YYYY"', 'Default date format', 'general'),
+qb-migration     | ('app.currency', '"USD"', 'Default currency', 'general'),
+qb-migration     | ('time_clock.grace_period_minutes', '5', 'Grace period for clock in/out', 'time_clock'),
+qb-migration     | ('time_clock.auto_approve_threshold_hours', '40', 'Hours threshold for auto-approval', 'time_clock'),
+qb-migration     | ('notifications.email_enabled', 'true', 'Enable email notifications', 'notifications'),
+qb-migration     | ('notifications.sms_enabled', 'false', 'Enable SMS notifications', 'notifications'),
+qb-migration     | ('quickbooks.sync_frequency_minutes', '60', 'QuickBooks sync frequency', 'integrations');
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 9: FUNCTIONS AND TRIGGERS
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Update timestamp function
+qb-migration     | CREATE OR REPLACE FUNCTION update_updated_at_column()
+qb-migration     | RETURNS TRIGGER AS $$
+qb-migration     | BEGIN
+qb-migration     |     NEW.updated_at = NOW();
+qb-migration     |     RETURN NEW;
+qb-migration     | END;
+qb-migration     | $$ LANGUAGE plpgsql;
+qb-migration     | 
+qb-migration     | -- Apply to all tables with updated_at
+qb-migration     | CREATE TRIGGER update_users_updated_at BEFORE UPDATE ON users
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_employees_updated_at BEFORE UPDATE ON employees
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_customers_updated_at BEFORE UPDATE ON customers
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_customer_contacts_updated_at BEFORE UPDATE ON customer_contacts
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_customer_locations_updated_at BEFORE UPDATE ON customer_locations
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_time_clock_entries_updated_at BEFORE UPDATE ON time_clock_entries
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_time_off_requests_updated_at BEFORE UPDATE ON time_off_requests
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_internal_notes_updated_at BEFORE UPDATE ON internal_notes
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | 
+qb-migration     | -- Audit trigger function
+qb-migration     | CREATE OR REPLACE FUNCTION audit_trigger_function()
+qb-migration     | RETURNS TRIGGER AS $$
+qb-migration     | DECLARE
+qb-migration     |     v_old_values JSONB;
+qb-migration     |     v_new_values JSONB;
+qb-migration     |     v_diff JSONB;
+qb-migration     | BEGIN
+qb-migration     |     IF TG_OP = 'DELETE' THEN
+qb-migration     |         v_old_values = to_jsonb(OLD);
+qb-migration     |         INSERT INTO audit_logs (
+qb-migration     |             user_id, 
+qb-migration     |             action, 
+qb-migration     |             entity_type, 
+qb-migration     |             entity_id, 
+qb-migration     |             entity_display_name,
+qb-migration     |             old_values,
+qb-migration     |             created_at
+qb-migration     |         ) VALUES (
+qb-migration     |             NULL, -- Set via application context
+qb-migration     |             'DELETE',
+qb-migration     |             TG_TABLE_NAME,
+qb-migration     |             OLD.id,
+qb-migration     |             CASE 
+qb-migration     |                 WHEN TG_TABLE_NAME = 'users' THEN OLD.email
+qb-migration     |                 WHEN TG_TABLE_NAME = 'customers' THEN OLD.display_name
+qb-migration     |                 ELSE OLD.id::text
+qb-migration     |             END,
+qb-migration     |             v_old_values,
+qb-migration     |             NOW()
+qb-migration     |         );
+qb-migration     |         RETURN OLD;
+qb-migration     |     ELSIF TG_OP = 'INSERT' THEN
+qb-migration     |         v_new_values = to_jsonb(NEW);
+qb-migration     |         INSERT INTO audit_logs (
+qb-migration     |             user_id,
+qb-migration     |             action,
+qb-migration     |             entity_type,
+qb-migration     |             entity_id,
+qb-migration     |             entity_display_name,
+qb-migration     |             new_values,
+qb-migration     |             created_at
+qb-migration     |         ) VALUES (
+qb-migration     |             NULL,
+qb-migration     |             'INSERT',
+qb-migration     |             TG_TABLE_NAME,
+qb-migration     |             NEW.id,
+qb-migration     |             CASE 
+qb-migration     |                 WHEN TG_TABLE_NAME = 'users' THEN NEW.email
+qb-migration     |                 WHEN TG_TABLE_NAME = 'customers' THEN NEW.display_name
+qb-migration     |                 ELSE NEW.id::text
+qb-migration     |             END,
+qb-migration     |             v_new_values,
+qb-migration     |             NOW()
+qb-migration     |         );
+qb-migration     |         RETURN NEW;
+qb-migration     |     ELSIF TG_OP = 'UPDATE' THEN
+qb-migration     |         v_old_values = to_jsonb(OLD);
+qb-migration     |         v_new_values = to_jsonb(NEW);
+qb-migration     |         
+qb-migration     |         -- Only log if something actually changed
+qb-migration     |         IF v_old_values != v_new_values THEN
+qb-migration     |             INSERT INTO audit_logs (
+qb-migration     |                 user_id,
+qb-migration     |                 action,
+qb-migration     |                 entity_type,
+qb-migration     |                 entity_id,
+qb-migration     |                 entity_display_name,
+qb-migration     |                 old_values,
+qb-migration     |                 new_values,
+qb-migration     |                 diff,
+qb-migration     |                 created_at
+qb-migration     |             ) VALUES (
+qb-migration     |                 NULL,
+qb-migration     |                 'UPDATE',
+qb-migration     |                 TG_TABLE_NAME,
+qb-migration     |                 NEW.id,
+qb-migration     |                 CASE 
+qb-migration     |                     WHEN TG_TABLE_NAME = 'users' THEN NEW.email
+qb-migration     |                     WHEN TG_TABLE_NAME = 'customers' THEN NEW.display_name
+qb-migration     |                     ELSE NEW.id::text
+qb-migration     |                 END,
+qb-migration     |                 v_old_values,
+qb-migration     |                 v_new_values,
+qb-migration     |                 jsonb_build_object(
+qb-migration     |                     'changed_fields', (
+qb-migration     |                         SELECT jsonb_object_agg(key, jsonb_build_object('old', v_old_values->key, 'new', v_new_values->key))
+qb-migration     |                         FROM jsonb_each(v_new_values)
+qb-migration     |                         WHERE v_old_values->key IS DISTINCT FROM v_new_values->key
+qb-migration     |                     )
+qb-migration     |                 ),
+qb-migration     |                 NOW()
+qb-migration     |             );
+qb-migration     |         END IF;
+qb-migration     |         RETURN NEW;
+qb-migration     |     END IF;
+qb-migration     |     RETURN NULL;
+qb-migration     | END;
+qb-migration     | $$ LANGUAGE plpgsql;
+qb-migration     | 
+qb-migration     | -- Apply audit triggers to important tables
+qb-migration     | CREATE TRIGGER audit_users AFTER INSERT OR UPDATE OR DELETE ON users
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-migration     | CREATE TRIGGER audit_customers AFTER INSERT OR UPDATE OR DELETE ON customers
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-migration     | CREATE TRIGGER audit_employees AFTER INSERT OR UPDATE OR DELETE ON employees
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 10: INITIAL DATA
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Create admin user (password: Admin123!)
+qb-migration     | -- In production, this should be changed immediately
+qb-migration     | INSERT INTO users (
+qb-migration     |     id,
+qb-migration     |     email,
+qb-migration     |     first_name,
+qb-migration     |     last_name,
+qb-migration     |     password_hash,
+qb-migration     |     role,
+qb-migration     |     email_verified,
+qb-migration     |     is_active
+qb-migration     | ) VALUES (
+qb-migration     |     gen_random_uuid(),
+qb-migration     |     'admin@sisterservice.com',
+qb-migration     |     'System',
+qb-migration     |     'Administrator',
+qb-migration     |     crypt('Admin123!', gen_salt('bf')),
+qb-migration     |     'admin',
+qb-migration     |     true,
+qb-migration     |     true
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Create corresponding employee record
+qb-migration     | INSERT INTO employees (
+qb-migration     |     user_id,
+qb-migration     |     employee_number,
+qb-migration     |     job_title,
+qb-migration     |     department,
+qb-migration     |     employment_status,
+qb-migration     |     hire_date
+qb-migration     | ) VALUES (
+qb-migration     |     (SELECT id FROM users WHERE email = 'admin@sisterservice.com'),
+qb-migration     |     'ADMIN-001',
+qb-migration     |     'System Administrator',
+qb-migration     |     'IT',
+qb-migration     |     'active',
+qb-migration     |     CURRENT_DATE
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- ROLLBACK INSTRUCTIONS
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | /*
+qb-migration     | To rollback this migration:
+qb-migration     | 
+qb-migration     | DROP TRIGGER IF EXISTS audit_users ON users;
+qb-migration     | DROP TRIGGER IF EXISTS audit_customers ON customers;
+qb-migration     | DROP TRIGGER IF EXISTS audit_employees ON employees;
+qb-migration     | DROP FUNCTION IF EXISTS audit_trigger_function();
+qb-migration     | 
+qb-migration     | DROP TRIGGER IF EXISTS update_users_updated_at ON users;
+qb-migration     | DROP TRIGGER IF EXISTS update_employees_updated_at ON employees;
+qb-migration     | DROP TRIGGER IF EXISTS update_customers_updated_at ON customers;
+qb-migration     | DROP TRIGGER IF EXISTS update_customer_contacts_updated_at ON customer_contacts;
+qb-migration     | DROP TRIGGER IF EXISTS update_customer_locations_updated_at ON customer_locations;
+qb-migration     | DROP TRIGGER IF EXISTS update_time_clock_entries_updated_at ON time_clock_entries;
+qb-migration     | DROP TRIGGER IF EXISTS update_time_off_requests_updated_at ON time_off_requests;
+qb-migration     | DROP TRIGGER IF EXISTS update_internal_notes_updated_at ON internal_notes;
+qb-migration     | DROP FUNCTION IF EXISTS update_updated_at_column();
+qb-migration     | 
+qb-migration     | DROP TABLE IF EXISTS system_settings;
+qb-migration     | DROP TABLE IF EXISTS audit_logs;
+qb-migration     | DROP TABLE IF EXISTS internal_notes;
+qb-migration     | DROP TABLE IF EXISTS time_off_requests;
+qb-migration     | DROP TABLE IF EXISTS time_clock_entries;
+qb-migration     | DROP TABLE IF EXISTS customer_locations;
+qb-migration     | DROP TABLE IF EXISTS customer_contacts;
+qb-migration     | DROP TABLE IF EXISTS customers;
+qb-migration     | DROP TABLE IF EXISTS employees;
+qb-migration     | DROP TABLE IF EXISTS password_reset_tokens;
+qb-migration     | DROP TABLE IF EXISTS user_sessions;
+qb-migration     | DROP TABLE IF EXISTS users;
+qb-migration     | 
+qb-migration     | DROP TYPE IF EXISTS job_status;
+qb-migration     | DROP TYPE IF EXISTS time_entry_type;
+qb-migration     | DROP TYPE IF EXISTS employment_status;
+qb-migration     | DROP TYPE IF EXISTS user_role;
+qb-migration     | 
+qb-migration     | DROP EXTENSION IF EXISTS "pg_stat_statements";
+qb-migration     | DROP EXTENSION IF EXISTS "pgcrypto";
+qb-migration     | DROP EXTENSION IF EXISTS "uuid-ossp";
+qb-migration     | */
+qb-migration     | 
+qb-migration     | ;
+qb-migration     | INSERT INTO "public"."pgmigrations" (name, run_on) VALUES ('001_initial_schema', NOW());
+qb-migration     | 
+qb-migration     | 
+qb-migration     | Error executing:
+qb-migration     | -- CREATE NEW FILE: backend/migrations/001_initial_schema.sql
+qb-migration     | -- Initial Database Schema for Sister Service Dashboard
+qb-migration     | -- Core tables for users, authentication, and basic business entities
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 1: EXTENSIONS AND ENUMS
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Enable UUID extension
+qb-migration     | CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+qb-migration     | CREATE EXTENSION IF NOT EXISTS "pgcrypto"; -- For password hashing
+qb-migration     | CREATE EXTENSION IF NOT EXISTS "pg_stat_statements"; -- Query performance
+qb-migration     | 
+qb-migration     | -- Enum: User roles
+qb-migration     | CREATE TYPE user_role AS ENUM (
+qb-migration     |     'admin',
+qb-migration     |     'manager',
+qb-migration     |     'dispatcher',
+qb-migration     |     'field_supervisor',
+qb-migration     |     'technician',
+qb-migration     |     'accountant',
+qb-migration     |     'viewer'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Enum: Employment status
+qb-migration     | CREATE TYPE employment_status AS ENUM (
+qb-migration     |     'active',
+qb-migration     |     'inactive',
+qb-migration     |     'on_leave',
+qb-migration     |     'terminated',
+qb-migration     |     'onboarding'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Enum: Time entry types
+qb-migration     | CREATE TYPE time_entry_type AS ENUM (
+qb-migration     |     'clock_in',
+qb-migration     |     'clock_out',
+qb-migration     |     'break_start',
+qb-migration     |     'break_end',
+qb-migration     |     'lunch_start',
+qb-migration     |     'lunch_end',
+qb-migration     |     'travel_start',
+qb-migration     |     'travel_end'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Enum: Job status
+qb-migration     | CREATE TYPE job_status AS ENUM (
+qb-migration     |     'scheduled',
+qb-migration     |     'dispatched',
+qb-migration     |     'en_route',
+qb-migration     |     'on_site',
+qb-migration     |     'in_progress',
+qb-migration     |     'completed',
+qb-migration     |     'cancelled',
+qb-migration     |     'rescheduled',
+qb-migration     |     'pending_review'
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 2: CORE AUTHENTICATION TABLES
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Users table (extends Supabase Auth or local auth)
+qb-migration     | CREATE TABLE IF NOT EXISTS users (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-migration     |     -- Core identity
+qb-migration     |     email VARCHAR(255) UNIQUE NOT NULL,
+qb-migration     |     phone VARCHAR(50),
+qb-migration     |     first_name VARCHAR(100) NOT NULL,
+qb-migration     |     last_name VARCHAR(100) NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Authentication (if not using Supabase)
+qb-migration     |     password_hash VARCHAR(255),
+qb-migration     |     auth_provider VARCHAR(50) DEFAULT 'local', -- local, supabase, google, etc.
+qb-migration     |     auth_provider_id VARCHAR(255), -- ID from external provider
+qb-migration     |     
+qb-migration     |     -- Profile
+qb-migration     |     avatar_url TEXT,
+qb-migration     |     timezone VARCHAR(100) DEFAULT 'America/New_York',
+qb-migration     |     locale VARCHAR(10) DEFAULT 'en-US',
+qb-migration     |     
+qb-migration     |     -- Status & Role
+qb-migration     |     role user_role NOT NULL DEFAULT 'technician',
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     email_verified BOOLEAN DEFAULT false,
+qb-migration     |     phone_verified BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Security
+qb-migration     |     mfa_enabled BOOLEAN DEFAULT false,
+qb-migration     |     mfa_secret VARCHAR(255),
+qb-migration     |     last_login_at TIMESTAMPTZ,
+qb-migration     |     last_login_ip INET,
+qb-migration     |     login_count INTEGER DEFAULT 0,
+qb-migration     |     password_changed_at TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     preferences JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     deleted_at TIMESTAMPTZ, -- Soft delete
+qb-migration     |     
+qb-migration     |     -- Constraints
+qb-migration     |     CONSTRAINT valid_email CHECK (email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$')
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Indexes
+qb-migration     | CREATE INDEX idx_users_email ON users(email) WHERE deleted_at IS NULL;
+qb-migration     | CREATE INDEX idx_users_role ON users(role) WHERE is_active = true;
+qb-migration     | CREATE INDEX idx_users_created_at ON users(created_at);
+qb-migration     | CREATE INDEX idx_users_deleted_at ON users(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-migration     | CREATE INDEX idx_users_name ON users(last_name, first_name);
+qb-migration     | CREATE INDEX idx_users_metadata_gin ON users USING GIN (metadata);
+qb-migration     | 
+qb-migration     | COMMENT ON TABLE users IS 'System users with authentication and profile information';
+qb-migration     | 
+qb-migration     | -- User sessions (for local auth or additional tracking)
+qb-migration     | CREATE TABLE IF NOT EXISTS user_sessions (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Session info
+qb-migration     |     token VARCHAR(500) UNIQUE NOT NULL,
+qb-migration     |     refresh_token VARCHAR(500) UNIQUE,
+qb-migration     |     
+qb-migration     |     -- Device info
+qb-migration     |     user_agent TEXT,
+qb-migration     |     ip_address INET,
+qb-migration     |     device_id VARCHAR(255),
+qb-migration     |     device_name VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     expires_at TIMESTAMPTZ NOT NULL,
+qb-migration     |     refresh_expires_at TIMESTAMPTZ,
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     last_activity_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     revoked_at TIMESTAMPTZ,
+qb-migration     |     revoked_reason VARCHAR(255)
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_user_sessions_user_id ON user_sessions(user_id);
+qb-migration     | CREATE INDEX idx_user_sessions_token ON user_sessions(token);
+qb-migration     | CREATE INDEX idx_user_sessions_expires ON user_sessions(expires_at) WHERE is_active = true;
+qb-migration     | CREATE INDEX idx_user_sessions_last_activity ON user_sessions(last_activity_at) WHERE is_active = true;
+qb-migration     | 
+qb-migration     | -- Password reset tokens
+qb-migration     | CREATE TABLE IF NOT EXISTS password_reset_tokens (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     token VARCHAR(255) UNIQUE NOT NULL,
+qb-migration     |     expires_at TIMESTAMPTZ NOT NULL,
+qb-migration     |     used_at TIMESTAMPTZ,
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     created_by_ip INET
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_password_reset_tokens_token ON password_reset_tokens(token);
+qb-migration     | CREATE INDEX idx_password_reset_tokens_user ON password_reset_tokens(user_id);
+qb-migration     | CREATE INDEX idx_password_reset_tokens_expires ON password_reset_tokens(expires_at) WHERE used_at IS NULL;
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 3: EMPLOYEE MANAGEMENT
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Employees (extends users with job-specific fields)
+qb-migration     | CREATE TABLE IF NOT EXISTS employees (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     user_id UUID UNIQUE NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Employment details
+qb-migration     |     employee_number VARCHAR(50) UNIQUE,
+qb-migration     |     employment_status employment_status NOT NULL DEFAULT 'active',
+qb-migration     |     hire_date DATE NOT NULL DEFAULT CURRENT_DATE,
+qb-migration     |     termination_date DATE,
+qb-migration     |     
+qb-migration     |     -- Job details
+qb-migration     |     job_title VARCHAR(100),
+qb-migration     |     department VARCHAR(100),
+qb-migration     |     reports_to UUID REFERENCES employees(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Compensation
+qb-migration     |     pay_type VARCHAR(50) NOT NULL DEFAULT 'hourly', -- hourly, salary, contract
+qb-migration     |     pay_rate DECIMAL(10,2),
+qb-migration     |     pay_frequency VARCHAR(50) DEFAULT 'biweekly',
+qb-migration     |     
+qb-migration     |     -- Work details
+qb-migration     |     default_location_id UUID, -- References locations table (created later)
+qb-migration     |     work_phone VARCHAR(50),
+qb-migration     |     work_email VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Skills and certifications
+qb-migration     |     skills TEXT[],
+qb-migration     |     certifications JSONB DEFAULT '[]'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Preferences
+qb-migration     |     preferences JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_employees_user_id ON employees(user_id);
+qb-migration     | CREATE INDEX idx_employees_status ON employees(employment_status);
+qb-migration     | CREATE INDEX idx_employees_reports_to ON employees(reports_to);
+qb-migration     | CREATE INDEX idx_employees_employee_number ON employees(employee_number);
+qb-migration     | CREATE INDEX idx_employees_skills_gin ON employees USING GIN (skills);
+qb-migration     | CREATE INDEX idx_employees_certifications_gin ON employees USING GIN (certifications);
+qb-migration     | 
+qb-migration     | COMMENT ON TABLE employees IS 'Employee-specific information extending users table';
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 4: CUSTOMER MANAGEMENT
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Customers
+qb-migration     | CREATE TABLE IF NOT EXISTS customers (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-migration     |     -- Core info
+qb-migration     |     company_name VARCHAR(255),
+qb-migration     |     display_name VARCHAR(500) NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Contact info
+qb-migration     |     email VARCHAR(255),
+qb-migration     |     phone VARCHAR(50),
+qb-migration     |     mobile VARCHAR(50),
+qb-migration     |     fax VARCHAR(50),
+qb-migration     |     website VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Address
+qb-migration     |     address_line1 VARCHAR(255),
+qb-migration     |     address_line2 VARCHAR(255),
+qb-migration     |     city VARCHAR(100),
+qb-migration     |     state VARCHAR(50),
+qb-migration     |     postal_code VARCHAR(20),
+qb-migration     |     country VARCHAR(100) DEFAULT 'USA',
+qb-migration     |     
+qb-migration     |     -- Billing
+qb-migration     |     billing_address_same BOOLEAN DEFAULT true,
+qb-migration     |     billing_address_line1 VARCHAR(255),
+qb-migration     |     billing_address_line2 VARCHAR(255),
+qb-migration     |     billing_city VARCHAR(100),
+qb-migration     |     billing_state VARCHAR(50),
+qb-migration     |     billing_postal_code VARCHAR(20),
+qb-migration     |     billing_country VARCHAR(100) DEFAULT 'USA',
+qb-migration     |     
+qb-migration     |     -- Business info
+qb-migration     |     tax_id VARCHAR(100),
+qb-migration     |     business_type VARCHAR(100),
+qb-migration     |     customer_type VARCHAR(50), -- residential, commercial, industrial
+qb-migration     |     source VARCHAR(50), -- referral, website, phone, etc.
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     is_deleted BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- QuickBooks sync
+qb-migration     |     qb_id VARCHAR(255),
+qb-migration     |     qb_sync_token VARCHAR(255),
+qb-migration     |     qb_synced_at TIMESTAMPTZ,
+qb-migration     |     qb_raw_data JSONB, -- Raw QuickBooks response
+qb-migration     |     
+qb-migration     |     -- Notes and metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     deleted_at TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     CONSTRAINT customers_qb_id_unique UNIQUE (qb_id)
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_customers_company_name ON customers(company_name);
+qb-migration     | CREATE INDEX idx_customers_display_name ON customers(display_name);
+qb-migration     | CREATE INDEX idx_customers_email ON customers(email);
+qb-migration     | CREATE INDEX idx_customers_phone ON customers(phone);
+qb-migration     | CREATE INDEX idx_customers_city_state ON customers(city, state);
+qb-migration     | CREATE INDEX idx_customers_qb_id ON customers(qb_id) WHERE qb_id IS NOT NULL;
+qb-migration     | CREATE INDEX idx_customers_active ON customers(is_active) WHERE is_deleted = false;
+qb-migration     | CREATE INDEX idx_customers_deleted ON customers(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-migration     | CREATE INDEX idx_customers_created_at ON customers(created_at);
+qb-migration     | CREATE INDEX idx_customers_metadata_gin ON customers USING GIN (metadata);
+qb-migration     | CREATE INDEX idx_customers_qb_raw_gin ON customers USING GIN (qb_raw_data) WHERE qb_raw_data IS NOT NULL;
+qb-migration     | 
+qb-migration     | -- Customer contacts
+qb-migration     | CREATE TABLE IF NOT EXISTS customer_contacts (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     customer_id UUID NOT NULL REFERENCES customers(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Contact info
+qb-migration     |     first_name VARCHAR(100) NOT NULL,
+qb-migration     |     last_name VARCHAR(100) NOT NULL,
+qb-migration     |     email VARCHAR(255),
+qb-migration     |     phone VARCHAR(50),
+qb-migration     |     mobile VARCHAR(50),
+qb-migration     |     
+qb-migration     |     -- Role
+qb-migration     |     title VARCHAR(100),
+qb-migration     |     department VARCHAR(100),
+qb-migration     |     is_primary BOOLEAN DEFAULT false,
+qb-migration     |     is_billing_contact BOOLEAN DEFAULT false,
+qb-migration     |     is_service_contact BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Preferences
+qb-migration     |     preferred_contact_method VARCHAR(50), -- email, phone, sms
+qb-migration     |     preferred_language VARCHAR(10) DEFAULT 'en',
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_customer_contacts_customer ON customer_contacts(customer_id);
+qb-migration     | CREATE INDEX idx_customer_contacts_email ON customer_contacts(email);
+qb-migration     | CREATE INDEX idx_customer_contacts_name ON customer_contacts(last_name, first_name);
+qb-migration     | CREATE INDEX idx_customer_contacts_primary ON customer_contacts(customer_id) WHERE is_primary = true;
+qb-migration     | 
+qb-migration     | -- Customer locations (job sites)
+qb-migration     | CREATE TABLE IF NOT EXISTS customer_locations (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     customer_id UUID NOT NULL REFERENCES customers(id) ON DELETE CASCADE,
+qb-migration     |     location_name VARCHAR(255) NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Address
+qb-migration     |     address_line1 VARCHAR(255) NOT NULL,
+qb-migration     |     address_line2 VARCHAR(255),
+qb-migration     |     city VARCHAR(100) NOT NULL,
+qb-migration     |     state VARCHAR(50) NOT NULL,
+qb-migration     |     postal_code VARCHAR(20) NOT NULL,
+qb-migration     |     country VARCHAR(100) DEFAULT 'USA',
+qb-migration     |     
+qb-migration     |     -- Coordinates
+qb-migration     |     latitude DECIMAL(10,8),
+qb-migration     |     longitude DECIMAL(11,8),
+qb-migration     |     
+qb-migration     |     -- Access info
+qb-migration     |     access_code VARCHAR(100),
+qb-migration     |     access_instructions TEXT,
+qb-migration     |     parking_info TEXT,
+qb-migration     |     
+qb-migration     |     -- Site details
+qb-migration     |     square_footage INTEGER,
+qb-migration     |     number_of_rooms INTEGER,
+qb-migration     |     number_of_bathrooms INTEGER,
+qb-migration     |     floor_type VARCHAR(100),
+qb-migration     |     special_requirements TEXT,
+qb-migration     |     
+qb-migration     |     -- Status
+qb-migration     |     is_active BOOLEAN DEFAULT true,
+qb-migration     |     is_default BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_customer_locations_customer ON customer_locations(customer_id);
+qb-migration     | CREATE INDEX idx_customer_locations_city_state ON customer_locations(city, state);
+qb-migration     | CREATE INDEX idx_customer_locations_coords ON customer_locations(latitude, longitude);
+qb-migration     | CREATE INDEX idx_customer_locations_default ON customer_locations(customer_id) WHERE is_default = true;
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 5: TIME CLOCK SYSTEM
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Time clock entries
+qb-migration     | CREATE TABLE IF NOT EXISTS time_clock_entries (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     employee_id UUID NOT NULL REFERENCES employees(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Entry details
+qb-migration     |     entry_type time_entry_type NOT NULL,
+qb-migration     |     entry_time TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     -- Location (where they clocked in/out)
+qb-migration     |     latitude DECIMAL(10,8),
+qb-migration     |     longitude DECIMAL(11,8),
+qb-migration     |     location_name VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Device info
+qb-migration     |     device_type VARCHAR(50), -- mobile, web, kiosk
+qb-migration     |     device_id VARCHAR(255),
+qb-migration     |     ip_address INET,
+qb-migration     |     user_agent TEXT,
+qb-migration     |     
+qb-migration     |     -- Related entities
+qb-migration     |     job_id UUID, -- References jobs table (created later)
+qb-migration     |     customer_location_id UUID REFERENCES customer_locations(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Approval
+qb-migration     |     approved_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     approved_at TIMESTAMPTZ,
+qb-migration     |     approval_status VARCHAR(50) DEFAULT 'pending', -- pending, approved, rejected
+qb-migration     |     
+qb-migration     |     -- Adjustments
+qb-migration     |     adjusted_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     adjusted_at TIMESTAMPTZ,
+qb-migration     |     adjustment_reason TEXT,
+qb-migration     |     original_entry_time TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     notes TEXT,
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_time_clock_employee ON time_clock_entries(employee_id);
+qb-migration     | CREATE INDEX idx_time_clock_entry_time ON time_clock_entries(entry_time);
+qb-migration     | CREATE INDEX idx_time_clock_entry_type ON time_clock_entries(entry_type);
+qb-migration     | CREATE INDEX idx_time_clock_job ON time_clock_entries(job_id);
+qb-migration     | CREATE INDEX idx_time_clock_approval_status ON time_clock_entries(approval_status);
+qb-migration     | CREATE INDEX idx_time_clock_location ON time_clock_entries(latitude, longitude);
+qb-migration     | CREATE INDEX idx_time_clock_employee_date ON time_clock_entries(employee_id, DATE(entry_time));
+qb-migration     | 
+qb-migration     | -- Time off requests
+qb-migration     | CREATE TABLE IF NOT EXISTS time_off_requests (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     employee_id UUID NOT NULL REFERENCES employees(id) ON DELETE CASCADE,
+qb-migration     |     
+qb-migration     |     -- Request details
+qb-migration     |     request_type VARCHAR(50) NOT NULL, -- vacation, sick, personal, bereavement, jury_duty, etc.
+qb-migration     |     start_date DATE NOT NULL,
+qb-migration     |     end_date DATE NOT NULL,
+qb-migration     |     hours_requested DECIMAL(5,2),
+qb-migration     |     
+qb-migration     |     -- Reason
+qb-migration     |     reason TEXT,
+qb-migration     |     attachment_url TEXT,
+qb-migration     |     
+qb-migration     |     -- Approval flow
+qb-migration     |     status VARCHAR(50) NOT NULL DEFAULT 'pending', -- pending, approved, rejected, cancelled
+qb-migration     |     requested_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     reviewed_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     reviewed_at TIMESTAMPTZ,
+qb-migration     |     review_notes TEXT,
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     
+qb-migration     |     CONSTRAINT valid_dates CHECK (end_date >= start_date)
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_time_off_requests_employee ON time_off_requests(employee_id);
+qb-migration     | CREATE INDEX idx_time_off_requests_dates ON time_off_requests(start_date, end_date);
+qb-migration     | CREATE INDEX idx_time_off_requests_status ON time_off_requests(status);
+qb-migration     | CREATE INDEX idx_time_off_requests_employee_status ON time_off_requests(employee_id, status);
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 6: INTERNAL NOTES SYSTEM
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Internal notes (polymorphic associations)
+qb-migration     | CREATE TABLE IF NOT EXISTS internal_notes (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-migration     |     -- Polymorphic association
+qb-migration     |     entity_type VARCHAR(50) NOT NULL, -- customer, job, employee, invoice, etc.
+qb-migration     |     entity_id UUID NOT NULL,
+qb-migration     |     
+qb-migration     |     -- Note content
+qb-migration     |     content TEXT NOT NULL,
+qb-migration     |     is_private BOOLEAN DEFAULT false, -- Only visible to certain roles
+qb-migration     |     is_pinned BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Pinned notes
+qb-migration     |     pinned_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     pinned_at TIMESTAMPTZ,
+qb-migration     |     
+qb-migration     |     -- Mentions
+qb-migration     |     mentions JSONB DEFAULT '[]'::jsonb, -- Array of user IDs mentioned
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     created_by UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     deleted_at TIMESTAMPTZ
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_internal_notes_entity ON internal_notes(entity_type, entity_id);
+qb-migration     | CREATE INDEX idx_internal_notes_created_by ON internal_notes(created_by);
+qb-migration     | CREATE INDEX idx_internal_notes_created_at ON internal_notes(created_at);
+qb-migration     | CREATE INDEX idx_internal_notes_pinned ON internal_notes(is_pinned) WHERE is_pinned = true;
+qb-migration     | CREATE INDEX idx_internal_notes_mentions_gin ON internal_notes USING GIN (mentions);
+qb-migration     | CREATE INDEX idx_internal_notes_deleted ON internal_notes(deleted_at) WHERE deleted_at IS NOT NULL;
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 7: AUDIT LOGGING
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Audit log for tracking all important changes
+qb-migration     | CREATE TABLE IF NOT EXISTS audit_logs (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     
+qb-migration     |     -- Who
+qb-migration     |     user_id UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     user_email VARCHAR(255),
+qb-migration     |     impersonated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     
+qb-migration     |     -- What
+qb-migration     |     action VARCHAR(100) NOT NULL, -- CREATE, UPDATE, DELETE, VIEW, EXPORT, etc.
+qb-migration     |     entity_type VARCHAR(50) NOT NULL,
+qb-migration     |     entity_id UUID,
+qb-migration     |     entity_display_name VARCHAR(500),
+qb-migration     |     
+qb-migration     |     -- Where
+qb-migration     |     ip_address INET,
+qb-migration     |     user_agent TEXT,
+qb-migration     |     request_path VARCHAR(500),
+qb-migration     |     request_method VARCHAR(10),
+qb-migration     |     
+qb-migration     |     -- Before/After
+qb-migration     |     old_values JSONB,
+qb-migration     |     new_values JSONB,
+qb-migration     |     diff JSONB,
+qb-migration     |     
+qb-migration     |     -- Context
+qb-migration     |     session_id UUID REFERENCES user_sessions(id) ON DELETE SET NULL,
+qb-migration     |     api_key_id VARCHAR(255),
+qb-migration     |     
+qb-migration     |     -- Metadata
+qb-migration     |     metadata JSONB DEFAULT '{}'::jsonb,
+qb-migration     |     
+qb-migration     |     -- Temporal
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_audit_logs_user_id ON audit_logs(user_id);
+qb-migration     | CREATE INDEX idx_audit_logs_entity ON audit_logs(entity_type, entity_id);
+qb-migration     | CREATE INDEX idx_audit_logs_action ON audit_logs(action);
+qb-migration     | CREATE INDEX idx_audit_logs_created_at ON audit_logs(created_at);
+qb-migration     | CREATE INDEX idx_audit_logs_created_at_date ON audit_logs(DATE(created_at));
+qb-migration     | CREATE INDEX idx_audit_logs_metadata_gin ON audit_logs USING GIN (metadata);
+qb-migration     | CREATE INDEX idx_audit_logs_old_new_gin ON audit_logs USING GIN (old_values) WHERE old_values IS NOT NULL;
+qb-migration     | CREATE INDEX idx_audit_logs_new_gin ON audit_logs USING GIN (new_values) WHERE new_values IS NOT NULL;
+qb-migration     | 
+qb-migration     | -- Partition by month for large installations (uncomment when ready)
+qb-migration     | /*
+qb-migration     | CREATE TABLE audit_logs_partitioned (LIKE audit_logs INCLUDING ALL) PARTITION BY RANGE (created_at);
+qb-migration     | CREATE TABLE audit_logs_2024_01 PARTITION OF audit_logs_partitioned FOR VALUES FROM ('2024-01-01') TO ('2024-02-01');
+qb-migration     | CREATE TABLE audit_logs_2024_02 PARTITION OF audit_logs_partitioned FOR VALUES FROM ('2024-02-01') TO ('2024-03-01');
+qb-migration     | -- Add more partitions as needed
+qb-migration     | */
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 8: SYSTEM CONFIGURATION
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- System settings
+qb-migration     | CREATE TABLE IF NOT EXISTS system_settings (
+qb-migration     |     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+qb-migration     |     key VARCHAR(255) UNIQUE NOT NULL,
+qb-migration     |     value JSONB NOT NULL,
+qb-migration     |     description TEXT,
+qb-migration     |     category VARCHAR(100) DEFAULT 'general',
+qb-migration     |     is_encrypted BOOLEAN DEFAULT false,
+qb-migration     |     
+qb-migration     |     -- Audit
+qb-migration     |     updated_by UUID REFERENCES users(id) ON DELETE SET NULL,
+qb-migration     |     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+qb-migration     |     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+qb-migration     | );
+qb-migration     | 
+qb-migration     | CREATE INDEX idx_system_settings_key ON system_settings(key);
+qb-migration     | CREATE INDEX idx_system_settings_category ON system_settings(category);
+qb-migration     | 
+qb-migration     | -- Initial system settings
+qb-migration     | INSERT INTO system_settings (key, value, description, category) VALUES
+qb-migration     | ('app.name', '"Sister Service Dashboard"', 'Application name', 'general'),
+qb-migration     | ('app.timezone', '"America/New_York"', 'Default timezone', 'general'),
+qb-migration     | ('app.date_format', '"MM/DD/YYYY"', 'Default date format', 'general'),
+qb-migration     | ('app.currency', '"USD"', 'Default currency', 'general'),
+qb-migration     | ('time_clock.grace_period_minutes', '5', 'Grace period for clock in/out', 'time_clock'),
+qb-migration     | ('time_clock.auto_approve_threshold_hours', '40', 'Hours threshold for auto-approval', 'time_clock'),
+qb-migration     | ('notifications.email_enabled', 'true', 'Enable email notifications', 'notifications'),
+qb-migration     | ('notifications.sms_enabled', 'false', 'Enable SMS notifications', 'notifications'),
+qb-migration     | ('quickbooks.sync_frequency_minutes', '60', 'QuickBooks sync frequency', 'integrations');
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 9: FUNCTIONS AND TRIGGERS
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Update timestamp function
+qb-migration     | CREATE OR REPLACE FUNCTION update_updated_at_column()
+qb-migration     | RETURNS TRIGGER AS $$
+qb-migration     | BEGIN
+qb-migration     |     NEW.updated_at = NOW();
+qb-migration     |     RETURN NEW;
+qb-migration     | END;
+qb-migration     | $$ LANGUAGE plpgsql;
+qb-migration     | 
+qb-migration     | -- Apply to all tables with updated_at
+qb-migration     | CREATE TRIGGER update_users_updated_at BEFORE UPDATE ON users
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_employees_updated_at BEFORE UPDATE ON employees
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_customers_updated_at BEFORE UPDATE ON customers
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_customer_contacts_updated_at BEFORE UPDATE ON customer_contacts
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_customer_locations_updated_at BEFORE UPDATE ON customer_locations
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_time_clock_entries_updated_at BEFORE UPDATE ON time_clock_entries
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_time_off_requests_updated_at BEFORE UPDATE ON time_off_requests
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | CREATE TRIGGER update_internal_notes_updated_at BEFORE UPDATE ON internal_notes
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();
+qb-migration     | 
+qb-migration     | -- Audit trigger function
+qb-migration     | CREATE OR REPLACE FUNCTION audit_trigger_function()
+qb-migration     | RETURNS TRIGGER AS $$
+qb-migration     | DECLARE
+qb-migration     |     v_old_values JSONB;
+qb-migration     |     v_new_values JSONB;
+qb-migration     |     v_diff JSONB;
+qb-migration     | BEGIN
+qb-migration     |     IF TG_OP = 'DELETE' THEN
+qb-migration     |         v_old_values = to_jsonb(OLD);
+qb-migration     |         INSERT INTO audit_logs (
+qb-migration     |             user_id, 
+qb-migration     |             action, 
+qb-migration     |             entity_type, 
+qb-migration     |             entity_id, 
+qb-migration     |             entity_display_name,
+qb-migration     |             old_values,
+qb-migration     |             created_at
+qb-migration     |         ) VALUES (
+qb-migration     |             NULL, -- Set via application context
+qb-migration     |             'DELETE',
+qb-migration     |             TG_TABLE_NAME,
+qb-migration     |             OLD.id,
+qb-migration     |             CASE 
+qb-migration     |                 WHEN TG_TABLE_NAME = 'users' THEN OLD.email
+qb-migration     |                 WHEN TG_TABLE_NAME = 'customers' THEN OLD.display_name
+qb-migration     |                 ELSE OLD.id::text
+qb-migration     |             END,
+qb-migration     |             v_old_values,
+qb-migration     |             NOW()
+qb-migration     |         );
+qb-migration     |         RETURN OLD;
+qb-migration     |     ELSIF TG_OP = 'INSERT' THEN
+qb-migration     |         v_new_values = to_jsonb(NEW);
+qb-migration     |         INSERT INTO audit_logs (
+qb-migration     |             user_id,
+qb-migration     |             action,
+qb-migration     |             entity_type,
+qb-migration     |             entity_id,
+qb-migration     |             entity_display_name,
+qb-migration     |             new_values,
+qb-migration     |             created_at
+qb-migration     |         ) VALUES (
+qb-migration     |             NULL,
+qb-migration     |             'INSERT',
+qb-migration     |             TG_TABLE_NAME,
+qb-migration     |             NEW.id,
+qb-migration     |             CASE 
+qb-migration     |                 WHEN TG_TABLE_NAME = 'users' THEN NEW.email
+qb-migration     |                 WHEN TG_TABLE_NAME = 'customers' THEN NEW.display_name
+qb-migration     |                 ELSE NEW.id::text
+qb-migration     |             END,
+qb-migration     |             v_new_values,
+qb-migration     |             NOW()
+qb-migration     |         );
+qb-migration     |         RETURN NEW;
+qb-migration     |     ELSIF TG_OP = 'UPDATE' THEN
+qb-migration     |         v_old_values = to_jsonb(OLD);
+qb-migration     |         v_new_values = to_jsonb(NEW);
+qb-migration     |         
+qb-migration     |         -- Only log if something actually changed
+qb-migration     |         IF v_old_values != v_new_values THEN
+qb-migration     |             INSERT INTO audit_logs (
+qb-migration     |                 user_id,
+qb-migration     |                 action,
+qb-migration     |                 entity_type,
+qb-migration     |                 entity_id,
+qb-migration     |                 entity_display_name,
+qb-migration     |                 old_values,
+qb-migration     |                 new_values,
+qb-migration     |                 diff,
+qb-migration     |                 created_at
+qb-migration     |             ) VALUES (
+qb-migration     |                 NULL,
+qb-migration     |                 'UPDATE',
+qb-migration     |                 TG_TABLE_NAME,
+qb-migration     |                 NEW.id,
+qb-migration     |                 CASE 
+qb-migration     |                     WHEN TG_TABLE_NAME = 'users' THEN NEW.email
+qb-migration     |                     WHEN TG_TABLE_NAME = 'customers' THEN NEW.display_name
+qb-migration     |                     ELSE NEW.id::text
+qb-migration     |                 END,
+qb-migration     |                 v_old_values,
+qb-migration     |                 v_new_values,
+qb-migration     |                 jsonb_build_object(
+qb-migration     |                     'changed_fields', (
+qb-migration     |                         SELECT jsonb_object_agg(key, jsonb_build_object('old', v_old_values->key, 'new', v_new_values->key))
+qb-migration     |                         FROM jsonb_each(v_new_values)
+qb-migration     |                         WHERE v_old_values->key IS DISTINCT FROM v_new_values->key
+qb-migration     |                     )
+qb-migration     |                 ),
+qb-migration     |                 NOW()
+qb-migration     |             );
+qb-migration     |         END IF;
+qb-migration     |         RETURN NEW;
+qb-migration     |     END IF;
+qb-migration     |     RETURN NULL;
+qb-migration     | END;
+qb-migration     | $$ LANGUAGE plpgsql;
+qb-migration     | 
+qb-migration     | -- Apply audit triggers to important tables
+qb-migration     | CREATE TRIGGER audit_users AFTER INSERT OR UPDATE OR DELETE ON users
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-migration     | CREATE TRIGGER audit_customers AFTER INSERT OR UPDATE OR DELETE ON customers
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-migration     | CREATE TRIGGER audit_employees AFTER INSERT OR UPDATE OR DELETE ON employees
+qb-migration     |     FOR EACH ROW EXECUTE FUNCTION audit_trigger_function();
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- PART 10: INITIAL DATA
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | -- Create admin user (password: Admin123!)
+qb-migration     | -- In production, this should be changed immediately
+qb-migration     | INSERT INTO users (
+qb-migration     |     id,
+qb-migration     |     email,
+qb-migration     |     first_name,
+qb-migration     |     last_name,
+qb-migration     |     password_hash,
+qb-migration     |     role,
+qb-migration     |     email_verified,
+qb-migration     |     is_active
+qb-migration     | ) VALUES (
+qb-migration     |     gen_random_uuid(),
+qb-migration     |     'admin@sisterservice.com',
+qb-migration     |     'System',
+qb-migration     |     'Administrator',
+qb-migration     |     crypt('Admin123!', gen_salt('bf')),
+qb-migration     |     'admin',
+qb-migration     |     true,
+qb-migration     |     true
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- Create corresponding employee record
+qb-migration     | INSERT INTO employees (
+qb-migration     |     user_id,
+qb-migration     |     employee_number,
+qb-migration     |     job_title,
+qb-migration     |     department,
+qb-migration     |     employment_status,
+qb-migration     |     hire_date
+qb-migration     | ) VALUES (
+qb-migration     |     (SELECT id FROM users WHERE email = 'admin@sisterservice.com'),
+qb-migration     |     'ADMIN-001',
+qb-migration     |     'System Administrator',
+qb-migration     |     'IT',
+qb-migration     |     'active',
+qb-migration     |     CURRENT_DATE
+qb-migration     | );
+qb-migration     | 
+qb-migration     | -- =====================================================
+qb-migration     | -- ROLLBACK INSTRUCTIONS
+qb-migration     | -- =====================================================
+qb-migration     | 
+qb-migration     | /*
+qb-migration     | To rollback this migration:
+qb-migration     | 
+qb-migration     | DROP TRIGGER IF EXISTS audit_users ON users;
+qb-migration     | DROP TRIGGER IF EXISTS audit_customers ON customers;
+qb-migration     | DROP TRIGGER IF EXISTS audit_employees ON employees;
+qb-migration     | DROP FUNCTION IF EXISTS audit_trigger_function();
+qb-migration     | 
+qb-migration     | DROP TRIGGER IF EXISTS update_users_updated_at ON users;
+qb-migration     | DROP TRIGGER IF EXISTS update_employees_updated_at ON employees;
+qb-migration     | DROP TRIGGER IF EXISTS update_customers_updated_at ON customers;
+qb-migration     | DROP TRIGGER IF EXISTS update_customer_contacts_updated_at ON customer_contacts;
+qb-migration     | DROP TRIGGER IF EXISTS update_customer_locations_updated_at ON customer_locations;
+qb-migration     | DROP TRIGGER IF EXISTS update_time_clock_entries_updated_at ON time_clock_entries;
+qb-migration     | DROP TRIGGER IF EXISTS update_time_off_requests_updated_at ON time_off_requests;
+qb-migration     | DROP TRIGGER IF EXISTS update_internal_notes_updated_at ON internal_notes;
+qb-migration     | DROP FUNCTION IF EXISTS update_updated_at_column();
+qb-migration     | 
+qb-migration     | DROP TABLE IF EXISTS system_settings;
+qb-migration     | DROP TABLE IF EXISTS audit_logs;
+qb-migration     | DROP TABLE IF EXISTS internal_notes;
+qb-migration     | DROP TABLE IF EXISTS time_off_requests;
+qb-migration     | DROP TABLE IF EXISTS time_clock_entries;
+qb-migration     | DROP TABLE IF EXISTS customer_locations;
+qb-migration     | DROP TABLE IF EXISTS customer_contacts;
+qb-migration     | DROP TABLE IF EXISTS customers;
+qb-migration     | DROP TABLE IF EXISTS employees;
+qb-migration     | DROP TABLE IF EXISTS password_reset_tokens;
+qb-migration     | DROP TABLE IF EXISTS user_sessions;
+qb-migration     | DROP TABLE IF EXISTS users;
+qb-migration     | 
+qb-migration     | DROP TYPE IF EXISTS job_status;
+qb-migration     | DROP TYPE IF EXISTS time_entry_type;
+qb-migration     | DROP TYPE IF EXISTS employment_status;
+qb-migration     | DROP TYPE IF EXISTS user_role;
+qb-migration     | 
+qb-migration     | DROP EXTENSION IF EXISTS "pg_stat_statements";
+qb-migration     | DROP EXTENSION IF EXISTS "pgcrypto";
+qb-migration     | DROP EXTENSION IF EXISTS "uuid-ossp";
+qb-migration     | */
+qb-migration     | 
+qb-migration     | ;
+qb-migration     | error: functions in index expression must be marked IMMUTABLE
+qb-migration     | 
+qb-migration     | > Rolling back attempted migration ...
+qb-migration     | error: functions in index expression must be marked IMMUTABLE
+qb-migration     |     at /app/node_modules/pg/lib/client.js:624:17
+qb-migration     |     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+qb-migration     |     at async Object.query (/app/node_modules/node-pg-migrate/dist/db.js:72:14)
+qb-migration     |     at async runner (/app/node_modules/node-pg-migrate/dist/runner.js:258:9) {
+qb-migration     |   length: 120,
+qb-migration     |   severity: 'ERROR',
+qb-migration     |   code: '42P17',
+qb-migration     |   detail: undefined,
+qb-migration     |   hint: undefined,
+qb-migration     |   position: undefined,
+qb-migration     |   internalPosition: undefined,
+qb-migration     |   internalQuery: undefined,
+qb-migration     |   where: undefined,
+qb-migration     |   schema: undefined,
+qb-migration     |   table: undefined,
+qb-migration     |   column: undefined,
+qb-migration     |   dataType: undefined,
+qb-migration     |   constraint: undefined,
+qb-migration     |   file: 'indexcmds.c',
+qb-migration     |   line: '1948',
+qb-migration     |   routine: 'ComputeIndexAttrs'
+qb-migration     | }
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_28_519Z-debug-0.log
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_29_283Z-debug-0.log
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_30_031Z-debug-0.log
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_30_957Z-debug-0.log
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_32_351Z-debug-0.log
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_34_382Z-debug-0.log
+qb-worker        | npm error Missing script: "start:worker:dev"
+qb-worker        | npm error
+qb-worker        | npm error Did you mean this?
+qb-worker        | npm error   npm run start:worker # run the "start:worker" package script
+qb-worker        | npm error
+qb-worker        | npm error To see a list of scripts, run:
+qb-worker        | npm error   npm run
+qb-worker        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-02-12T08_55_37_985Z-debug-0.log
